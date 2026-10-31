@@ -1,0 +1,2 @@
+PASS: 1069 assertions; 45 sprites / 651 frames; 28 WAV files; 4 languages; both story branches; save round trip and legacy import; 9 rendered previews.
+Runtime: 1.8.0_511

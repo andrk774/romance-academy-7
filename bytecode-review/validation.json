@@ -1,0 +1,49 @@
+﻿{
+    "OriginalFiles":  [
+                          {
+                              "File":  "borderless_window.dll",
+                              "SHA256":  "8FFEFC8494C8B3AAD6708E83065ECC42DA0CE240A44EFA1A4B7C88BD1808ECAA",
+                              "Unchanged":  true
+                          },
+                          {
+                              "File":  "data.win",
+                              "SHA256":  "0A2E00BBD3F5402C7053D881E60BE0CCB107FEEA9DCABEBBBBEE7DA4B0A89C34",
+                              "Unchanged":  true
+                          },
+                          {
+                              "File":  "ExecuteShell.dll",
+                              "SHA256":  "0DEF42ACF7E7A7A605C30DD0D3A37E953A8C92BCEEC54CBBC8F654C0AE8A8408",
+                              "Unchanged":  true
+                          },
+                          {
+                              "File":  "GMS-WinDev.dll",
+                              "SHA256":  "FC86C4F3E9BCB57928CAB5EBC43C99093B78C97246D400447AA1B4A5BD524266",
+                              "Unchanged":  true
+                          },
+                          {
+                              "File":  "options.ini",
+                              "SHA256":  "231A38CD537CC401AF99B8C52C40FF0BD405D170E5B92D50CE15F4F30238E4DD",
+                              "Unchanged":  true
+                          },
+                          {
+                              "File":  "Romance Academy 7.exe",
+                              "SHA256":  "6614E2774CB3BE054959B53799FC9708BEC4891B49523DAEE79B01086742C8F5",
+                              "Unchanged":  true
+                          },
+                          {
+                              "File":  "splash.png",
+                              "SHA256":  "25F8DA260E32088650FC5303F818AE2091D38792F5823439A92735D8A2DA7501",
+                              "Unchanged":  true
+                          }
+                      ],
+    "ExpectedCodeEntries":  295,
+    "GmlFiles":  295,
+    "AssemblyFiles":  295,
+    "MissingEntries":  [
+
+                       ],
+    "DisassemblyErrors":  [
+
+                          ],
+    "ToolArchiveSHA256":  "E7573E45D107BE34F81F955C6E4AFC3C7C8F2628E5A6F307A871E3825B3DFB40"
+}

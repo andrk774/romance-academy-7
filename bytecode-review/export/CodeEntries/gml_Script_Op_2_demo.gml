@@ -1,0 +1,15 @@
+global.combo = 0;
+global.love_points = 0;
+global.salud = 100;
+global.vidas = 3;
+global.carisma = 0;
+global.damage = 0;
+global.power_ups = 0;
+global.day = 1;
+global.hour = 7;
+global.minutes = 0;
+global.quest = "inicio";
+global.chaper = 1;
+scr_save();
+audio_stop_all();
+room_goto(rm_intro);

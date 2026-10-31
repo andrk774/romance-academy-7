@@ -1,0 +1,4199 @@
+{
+  "General": {
+    "BytecodeVersion": 17,
+    "FileName": "Academy of Romance 7",
+    "Name": "Academy_of_Romance_7",
+    "Major": 2,
+    "Minor": 2,
+    "Release": 2,
+    "Build": 302,
+    "RoomOrder": [
+      "room_inicio (UndertaleRoom)@0",
+      "rm_intro (UndertaleRoom)@1",
+      "rm_idiom (UndertaleRoom)@2",
+      "rm_menu (UndertaleRoom)@3",
+      "rm_history (UndertaleRoom)@4",
+      "rm_game (UndertaleRoom)@5",
+      "rm_test (UndertaleRoom)@6",
+      "room_test_giffany (UndertaleRoom)@7",
+      "rm_tests (UndertaleRoom)@8"
+    ]
+  },
+  "Code": [
+    {
+      "Name": "gml_Script_TXT_divertido",
+      "Length": 420,
+      "Instructions": 70
+    },
+    {
+      "Name": "gml_Script_AF_divertido",
+      "Length": 56,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Script_IDLE_divertido",
+      "Length": 196,
+      "Instructions": 36
+    },
+    {
+      "Name": "gml_Script_TXT_inicio",
+      "Length": 748,
+      "Instructions": 127
+    },
+    {
+      "Name": "gml_Script_AF_inicio",
+      "Length": 356,
+      "Instructions": 51
+    },
+    {
+      "Name": "gml_Script_A_Correct_bt_inicio",
+      "Length": 60,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Script_TXT_inicio_2",
+      "Length": 516,
+      "Instructions": 87
+    },
+    {
+      "Name": "gml_Script_AF_inicio_2",
+      "Length": 344,
+      "Instructions": 49
+    },
+    {
+      "Name": "gml_Script_A_Correct_bt_inicio_2",
+      "Length": 60,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Script_TXT_cosas_lindas",
+      "Length": 436,
+      "Instructions": 72
+    },
+    {
+      "Name": "gml_Script_AF_cosas_lindas",
+      "Length": 344,
+      "Instructions": 49
+    },
+    {
+      "Name": "gml_Script_A_Correct_bt_cosas_lindas",
+      "Length": 60,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Script_TXT_clase",
+      "Length": 628,
+      "Instructions": 104
+    },
+    {
+      "Name": "gml_Script_AF_clase",
+      "Length": 284,
+      "Instructions": 42
+    },
+    {
+      "Name": "gml_Script_Op_1_clase",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Script_Op_2_clase",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Script_TXT_Op_1_clase",
+      "Length": 724,
+      "Instructions": 120
+    },
+    {
+      "Name": "gml_Script_AF_Op_1_clase",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Script_IDLE_Op_1_clase",
+      "Length": 320,
+      "Instructions": 62
+    },
+    {
+      "Name": "gml_Script_TXT_Op_2_clase",
+      "Length": 532,
+      "Instructions": 88
+    },
+    {
+      "Name": "gml_Script_AF_Op_2_clase",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Script_IDLE_Op_2_clase",
+      "Length": 256,
+      "Instructions": 50
+    },
+    {
+      "Name": "gml_Script_IDLE_clase",
+      "Length": 232,
+      "Instructions": 46
+    },
+    {
+      "Name": "gml_Script_scr_opciones",
+      "Length": 1576,
+      "Instructions": 279
+    },
+    {
+      "Name": "gml_Script_scr_opciones_no_wrong",
+      "Length": 2004,
+      "Instructions": 348
+    },
+    {
+      "Name": "gml_Script_TXT_intenta",
+      "Length": 332,
+      "Instructions": 56
+    },
+    {
+      "Name": "gml_Script_AF_intenta",
+      "Length": 32,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Script_scr_incorrecto",
+      "Length": 148,
+      "Instructions": 28
+    },
+    {
+      "Name": "gml_Script_scr_points",
+      "Length": 936,
+      "Instructions": 168
+    },
+    {
+      "Name": "gml_Script_scr_set_newquest",
+      "Length": 68,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Script_scr_save",
+      "Length": 564,
+      "Instructions": 90
+    },
+    {
+      "Name": "gml_Script_scr_load",
+      "Length": 844,
+      "Instructions": 140
+    },
+    {
+      "Name": "gml_Script_scr_cat_creation",
+      "Length": 348,
+      "Instructions": 70
+    },
+    {
+      "Name": "gml_Script_TXT_demo",
+      "Length": 712,
+      "Instructions": 118
+    },
+    {
+      "Name": "gml_Script_AF_demo",
+      "Length": 296,
+      "Instructions": 44
+    },
+    {
+      "Name": "gml_Script_Op_1_demo",
+      "Length": 56,
+      "Instructions": 9
+    },
+    {
+      "Name": "gml_Script_Op_2_demo",
+      "Length": 192,
+      "Instructions": 32
+    },
+    {
+      "Name": "gml_Script_ExecuteShell1",
+      "Length": 816,
+      "Instructions": 150
+    },
+    {
+      "Name": "gml_Object_obj_controlador_Create_0",
+      "Length": 256,
+      "Instructions": 42
+    },
+    {
+      "Name": "gml_Object_obj_controlador_Alarm_0",
+      "Length": 128,
+      "Instructions": 22
+    },
+    {
+      "Name": "gml_Object_obj_controlador_Alarm_1",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_controlador_Step_0",
+      "Length": 132,
+      "Instructions": 24
+    },
+    {
+      "Name": "gml_Object_obj_controlador_Other_4",
+      "Length": 188,
+      "Instructions": 32
+    },
+    {
+      "Name": "gml_Object_obj_controlador_Draw_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_controlador_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_load_bar_Create_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_load_bar_Step_0",
+      "Length": 36,
+      "Instructions": 7
+    },
+    {
+      "Name": "gml_Object_obj_load_bar_Draw_0",
+      "Length": 348,
+      "Instructions": 64
+    },
+    {
+      "Name": "gml_Object_obj_load_bar_CleanUp_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_load_bar_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_load_circle_Step_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_load_circle_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_transition_Create_0",
+      "Length": 52,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_obj_transition_Alarm_0",
+      "Length": 116,
+      "Instructions": 19
+    },
+    {
+      "Name": "gml_Object_obj_transition_Step_0",
+      "Length": 180,
+      "Instructions": 31
+    },
+    {
+      "Name": "gml_Object_obj_transition_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_transition_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_test_ddlc_Create_0",
+      "Length": 64,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Object_test_ddlc_Alarm_0",
+      "Length": 44,
+      "Instructions": 7
+    },
+    {
+      "Name": "gml_Object_test_ddlc_Step_0",
+      "Length": 300,
+      "Instructions": 45
+    },
+    {
+      "Name": "gml_Object_test_ddlc_Draw_0",
+      "Length": 212,
+      "Instructions": 34
+    },
+    {
+      "Name": "gml_Object_test_ddlc_CleanUp_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_test_ddlc_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_load_Create_0",
+      "Length": 72,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Object_obj_load_Alarm_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_load_Alarm_1",
+      "Length": 36,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_load_Step_0",
+      "Length": 20,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_load_Step_1",
+      "Length": 20,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_load_Step_2",
+      "Length": 20,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_load_Other_10",
+      "Length": 552,
+      "Instructions": 89
+    },
+    {
+      "Name": "gml_Object_obj_load_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_sprites_load_Create_0",
+      "Length": 36,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_sprites_load_Step_0",
+      "Length": 64,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_sprites_load_Other_7",
+      "Length": 128,
+      "Instructions": 23
+    },
+    {
+      "Name": "gml_Object_sprites_load_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_2000_Create_0",
+      "Length": 128,
+      "Instructions": 24
+    },
+    {
+      "Name": "gml_Object_obj_2000_Alarm_0",
+      "Length": 68,
+      "Instructions": 13
+    },
+    {
+      "Name": "gml_Object_obj_2000_Step_0",
+      "Length": 72,
+      "Instructions": 15
+    },
+    {
+      "Name": "gml_Object_obj_2000_Other_7",
+      "Length": 72,
+      "Instructions": 14
+    },
+    {
+      "Name": "gml_Object_obj_2000_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_flags_Alarm_0",
+      "Length": 80,
+      "Instructions": 15
+    },
+    {
+      "Name": "gml_Object_obj_flags_Step_0",
+      "Length": 116,
+      "Instructions": 16
+    },
+    {
+      "Name": "gml_Object_obj_flags_Mouse_4",
+      "Length": 428,
+      "Instructions": 80
+    },
+    {
+      "Name": "gml_Object_obj_flags_Mouse_10",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_flags_Draw_0",
+      "Length": 152,
+      "Instructions": 23
+    },
+    {
+      "Name": "gml_Object_obj_flags_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_hearth_menu_Create_0",
+      "Length": 80,
+      "Instructions": 14
+    },
+    {
+      "Name": "gml_Object_obj_hearth_menu_Alarm_0",
+      "Length": 112,
+      "Instructions": 18
+    },
+    {
+      "Name": "gml_Object_obj_hearth_menu_Alarm_1",
+      "Length": 112,
+      "Instructions": 18
+    },
+    {
+      "Name": "gml_Object_obj_hearth_menu_Step_0",
+      "Length": 448,
+      "Instructions": 81
+    },
+    {
+      "Name": "gml_Object_obj_hearth_menu_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_spark_Create_0",
+      "Length": 188,
+      "Instructions": 34
+    },
+    {
+      "Name": "gml_Object_obj_spark_Step_0",
+      "Length": 504,
+      "Instructions": 94
+    },
+    {
+      "Name": "gml_Object_obj_spark_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Create_0",
+      "Length": 164,
+      "Instructions": 26
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Destroy_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Alarm_0",
+      "Length": 108,
+      "Instructions": 19
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Alarm_1",
+      "Length": 16,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Alarm_2",
+      "Length": 80,
+      "Instructions": 15
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Step_0",
+      "Length": 680,
+      "Instructions": 112
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Mouse_4",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_get_name_Draw_0",
+      "Length": 800,
+      "Instructions": 143
+    },
+    {
+      "Name": "gml_Object_obj_get_name_KeyPress_13",
+      "Length": 740,
+      "Instructions": 128
+    },
+    {
+      "Name": "gml_Object_obj_get_name_KeyRelease_13",
+      "Length": 32,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_get_name_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_flower_Create_0",
+      "Length": 28,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_flower_Step_0",
+      "Length": 68,
+      "Instructions": 11
+    },
+    {
+      "Name": "gml_Object_obj_flower_Mouse_7",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_flower_Mouse_4",
+      "Length": 108,
+      "Instructions": 22
+    },
+    {
+      "Name": "gml_Object_obj_flower_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_buttons_Create_0",
+      "Length": 56,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_buttons_Alarm_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_buttons_Step_0",
+      "Length": 568,
+      "Instructions": 111
+    },
+    {
+      "Name": "gml_Object_obj_buttons_Mouse_10",
+      "Length": 56,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Object_obj_buttons_Mouse_11",
+      "Length": 40,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_buttons_Mouse_4",
+      "Length": 44,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_buttons_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_text_h_Create_0",
+      "Length": 288,
+      "Instructions": 49
+    },
+    {
+      "Name": "gml_Object_obj_text_h_Step_0",
+      "Length": 184,
+      "Instructions": 33
+    },
+    {
+      "Name": "gml_Object_obj_text_h_Draw_0",
+      "Length": 248,
+      "Instructions": 46
+    },
+    {
+      "Name": "gml_Object_obj_text_h_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_game_bg_Create_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_game_bg_Draw_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_game_bg_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_game_Create_0",
+      "Length": 328,
+      "Instructions": 55
+    },
+    {
+      "Name": "gml_Object_obj_giffany_game_Alarm_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_giffany_game_Step_0",
+      "Length": 124,
+      "Instructions": 22
+    },
+    {
+      "Name": "gml_Object_obj_giffany_game_Draw_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_game_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Create_0",
+      "Length": 344,
+      "Instructions": 56
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Alarm_0",
+      "Length": 88,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Alarm_1",
+      "Length": 140,
+      "Instructions": 28
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Step_0",
+      "Length": 2208,
+      "Instructions": 381
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Other_10",
+      "Length": 948,
+      "Instructions": 164
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Other_11",
+      "Length": 948,
+      "Instructions": 164
+    },
+    {
+      "Name": "gml_Object_obj_text_box_Draw_64",
+      "Length": 708,
+      "Instructions": 129
+    },
+    {
+      "Name": "gml_Object_obj_text_box_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_day_night_Create_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_day_night_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_day_night_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_SPACE_Create_0",
+      "Length": 120,
+      "Instructions": 22
+    },
+    {
+      "Name": "gml_Object_obj_SPACE_Step_0",
+      "Length": 64,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Object_obj_SPACE_Mouse_4",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_SPACE_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_SPACE_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_mouth_Create_0",
+      "Length": 172,
+      "Instructions": 26
+    },
+    {
+      "Name": "gml_Object_obj_giffany_mouth_Alarm_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_giffany_mouth_Step_0",
+      "Length": 1292,
+      "Instructions": 223
+    },
+    {
+      "Name": "gml_Object_obj_giffany_mouth_Draw_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_mouth_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_eyes_Create_0",
+      "Length": 196,
+      "Instructions": 33
+    },
+    {
+      "Name": "gml_Object_obj_giffany_eyes_Alarm_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_giffany_eyes_Step_0",
+      "Length": 204,
+      "Instructions": 39
+    },
+    {
+      "Name": "gml_Object_obj_giffany_eyes_Draw_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_eyes_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Create_0",
+      "Length": 148,
+      "Instructions": 22
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Alarm_0",
+      "Length": 224,
+      "Instructions": 39
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Step_0",
+      "Length": 380,
+      "Instructions": 74
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Step_1",
+      "Length": 212,
+      "Instructions": 39
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Step_2",
+      "Length": 212,
+      "Instructions": 39
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Mouse_10",
+      "Length": 32,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Mouse_11",
+      "Length": 32,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Mouse_4",
+      "Length": 416,
+      "Instructions": 82
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Other_10",
+      "Length": 136,
+      "Instructions": 20
+    },
+    {
+      "Name": "gml_Object_obj_opcion_Draw_0",
+      "Length": 548,
+      "Instructions": 96
+    },
+    {
+      "Name": "gml_Object_obj_opcion_KeyPress_13",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_opcion_KeyPress_82",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_opcion_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_gf_chibi_Create_0",
+      "Length": 48,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_gf_chibi_Alarm_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_gf_chibi_Step_0",
+      "Length": 392,
+      "Instructions": 71
+    },
+    {
+      "Name": "gml_Object_obj_gf_chibi_Draw_73",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_gf_chibi_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_gf_chibi_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_cat_Create_0",
+      "Length": 76,
+      "Instructions": 14
+    },
+    {
+      "Name": "gml_Object_obj_cat_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_cat_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_coin_Step_0",
+      "Length": 76,
+      "Instructions": 14
+    },
+    {
+      "Name": "gml_Object_obj_coin_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_coin_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_heart_small_Create_0",
+      "Length": 60,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_heart_small_Alarm_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_heart_small_Step_0",
+      "Length": 228,
+      "Instructions": 38
+    },
+    {
+      "Name": "gml_Object_obj_heart_small_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_heart_small_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_text_box_img_Create_0",
+      "Length": 48,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_text_box_img_Step_0",
+      "Length": 88,
+      "Instructions": 17
+    },
+    {
+      "Name": "gml_Object_obj_text_box_img_Step_1",
+      "Length": 88,
+      "Instructions": 17
+    },
+    {
+      "Name": "gml_Object_obj_text_box_img_Step_2",
+      "Length": 88,
+      "Instructions": 17
+    },
+    {
+      "Name": "gml_Object_obj_text_box_img_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_life_min_Create_0",
+      "Length": 88,
+      "Instructions": 16
+    },
+    {
+      "Name": "gml_Object_obj_life_min_Alarm_0",
+      "Length": 40,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_life_min_Alarm_1",
+      "Length": 72,
+      "Instructions": 12
+    },
+    {
+      "Name": "gml_Object_obj_life_min_Step_0",
+      "Length": 84,
+      "Instructions": 14
+    },
+    {
+      "Name": "gml_Object_obj_life_min_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_life_min_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_laught_controller_Create_0",
+      "Length": 100,
+      "Instructions": 14
+    },
+    {
+      "Name": "gml_Object_obj_laught_controller_Mouse_4",
+      "Length": 100,
+      "Instructions": 19
+    },
+    {
+      "Name": "gml_Object_obj_laught_controller_Other_10",
+      "Length": 136,
+      "Instructions": 24
+    },
+    {
+      "Name": "gml_Object_obj_laught_controller_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_gif_laugh_Create_0",
+      "Length": 64,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_gif_laugh_Step_0",
+      "Length": 32,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_gif_laugh_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Create_0",
+      "Length": 116,
+      "Instructions": 16
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Step_0",
+      "Length": 64,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Step_1",
+      "Length": 32,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Step_2",
+      "Length": 32,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Mouse_53",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Mouse_56",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_mouse_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_mouse_CleanUp_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_mouse_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Create_0",
+      "Length": 608,
+      "Instructions": 89
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Alarm_0",
+      "Length": 64,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Alarm_1",
+      "Length": 100,
+      "Instructions": 20
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Step_1",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Step_0",
+      "Length": 884,
+      "Instructions": 157
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Other_10",
+      "Length": 576,
+      "Instructions": 88
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Other_11",
+      "Length": 536,
+      "Instructions": 88
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_Draw_64",
+      "Length": 1968,
+      "Instructions": 363
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_KeyPress_107",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_KeyPress_109",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_hud_text_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_2_Create_0",
+      "Length": 152,
+      "Instructions": 21
+    },
+    {
+      "Name": "gml_Object_obj_giffany_2_Alarm_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_giffany_2_Step_0",
+      "Length": 1292,
+      "Instructions": 223
+    },
+    {
+      "Name": "gml_Object_obj_giffany_2_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_giffany_anim_frame_Create_0",
+      "Length": 44,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_giffany_anim_frame_Alarm_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_giffany_anim_frame_Step_0",
+      "Length": 476,
+      "Instructions": 85
+    },
+    {
+      "Name": "gml_Object_obj_giffany_anim_frame_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_camera_Create_0",
+      "Length": 176,
+      "Instructions": 30
+    },
+    {
+      "Name": "gml_Object_obj_camera_Step_1",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_camera_Step_0",
+      "Length": 1036,
+      "Instructions": 175
+    },
+    {
+      "Name": "gml_Object_obj_camera_Keyboard_13",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_camera_Keyboard_107",
+      "Length": 44,
+      "Instructions": 7
+    },
+    {
+      "Name": "gml_Object_obj_camera_Keyboard_109",
+      "Length": 44,
+      "Instructions": 7
+    },
+    {
+      "Name": "gml_Object_obj_camera_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_open_window_Create_0",
+      "Length": 180,
+      "Instructions": 31
+    },
+    {
+      "Name": "gml_Object_obj_open_window_Alarm_0",
+      "Length": 328,
+      "Instructions": 58
+    },
+    {
+      "Name": "gml_Object_obj_open_window_Alarm_1",
+      "Length": 44,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_open_window_Step_0",
+      "Length": 120,
+      "Instructions": 24
+    },
+    {
+      "Name": "gml_Object_obj_open_window_Draw_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_open_window_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_programers_Create_0",
+      "Length": 56,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_programers_Alarm_0",
+      "Length": 176,
+      "Instructions": 33
+    },
+    {
+      "Name": "gml_Object_obj_programers_Alarm_1",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_programers_Step_0",
+      "Length": 228,
+      "Instructions": 41
+    },
+    {
+      "Name": "gml_Object_obj_programers_Other_7",
+      "Length": 48,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Object_obj_programers_KeyPress_32",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_programers_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_no_soy_Create_0",
+      "Length": 256,
+      "Instructions": 47
+    },
+    {
+      "Name": "gml_Object_obj_no_soy_Alarm_0",
+      "Length": 68,
+      "Instructions": 11
+    },
+    {
+      "Name": "gml_Object_obj_no_soy_Step_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_no_soy_CleanUp_0",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_no_soy_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_special_Create_0",
+      "Length": 228,
+      "Instructions": 43
+    },
+    {
+      "Name": "gml_Object_obj_special_Alarm_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_special_Step_0",
+      "Length": 140,
+      "Instructions": 28
+    },
+    {
+      "Name": "gml_Object_obj_special_Other_5",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_special_Other_10",
+      "Length": 0,
+      "Instructions": 0
+    },
+    {
+      "Name": "gml_Object_obj_special_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_example_Create_0",
+      "Length": 20,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_example_Alarm_0",
+      "Length": 324,
+      "Instructions": 59
+    },
+    {
+      "Name": "gml_Object_obj_example_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_control_Create_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_control_Alarm_0",
+      "Length": 36,
+      "Instructions": 5
+    },
+    {
+      "Name": "gml_Object_obj_control_Step_2",
+      "Length": 164,
+      "Instructions": 28
+    },
+    {
+      "Name": "gml_Object_obj_control_Step_0",
+      "Length": 160,
+      "Instructions": 29
+    },
+    {
+      "Name": "gml_Object_obj_control_Draw_0",
+      "Length": 48,
+      "Instructions": 7
+    },
+    {
+      "Name": "gml_Object_obj_control_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_exit_Create_0",
+      "Length": 24,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_Object_obj_exit_Mouse_10",
+      "Length": 112,
+      "Instructions": 18
+    },
+    {
+      "Name": "gml_Object_obj_exit_Mouse_11",
+      "Length": 76,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_obj_exit_Mouse_0",
+      "Length": 48,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_obj_exit_Draw_64",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_exit_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Object_obj_backgorund_hud_Create_0",
+      "Length": 44,
+      "Instructions": 6
+    },
+    {
+      "Name": "gml_Object_obj_backgorund_hud_Step_0",
+      "Length": 64,
+      "Instructions": 10
+    },
+    {
+      "Name": "gml_Object_obj_backgorund_hud_Draw_0",
+      "Length": 252,
+      "Instructions": 56
+    },
+    {
+      "Name": "gml_Object_obj_backgorund_hud_Draw_73",
+      "Length": 360,
+      "Instructions": 70
+    },
+    {
+      "Name": "gml_Object_obj_backgorund_hud_PreCreate_0",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Room_rm_idiom_Create",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_RoomCC_rm_idiom_0_Create",
+      "Length": 16,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_RoomCC_rm_idiom_1_Create",
+      "Length": 16,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_RoomCC_rm_idiom_2_Create",
+      "Length": 16,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_RoomCC_rm_idiom_3_Create",
+      "Length": 16,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Room_rm_menu_Create",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_RoomCC_rm_menu_0_Create",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_RoomCC_rm_menu_1_Create",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_RoomCC_rm_menu_2_Create",
+      "Length": 12,
+      "Instructions": 2
+    },
+    {
+      "Name": "gml_Room_rm_history_Create",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_Room_rm_game_Create",
+      "Length": 36,
+      "Instructions": 8
+    },
+    {
+      "Name": "gml_RoomCC_rm_game_0_Create",
+      "Length": 28,
+      "Instructions": 4
+    },
+    {
+      "Name": "gml_RoomCC_rm_game_1_Create",
+      "Length": 28,
+      "Instructions": 4
+    }
+  ],
+  "Scripts": [
+    {
+      "Name": "TXT_divertido",
+      "Code": "gml_Script_TXT_divertido"
+    },
+    {
+      "Name": "AF_divertido",
+      "Code": "gml_Script_AF_divertido"
+    },
+    {
+      "Name": "IDLE_divertido",
+      "Code": "gml_Script_IDLE_divertido"
+    },
+    {
+      "Name": "TXT_inicio",
+      "Code": "gml_Script_TXT_inicio"
+    },
+    {
+      "Name": "AF_inicio",
+      "Code": "gml_Script_AF_inicio"
+    },
+    {
+      "Name": "A_Correct_bt_inicio",
+      "Code": "gml_Script_A_Correct_bt_inicio"
+    },
+    {
+      "Name": "TXT_inicio_2",
+      "Code": "gml_Script_TXT_inicio_2"
+    },
+    {
+      "Name": "AF_inicio_2",
+      "Code": "gml_Script_AF_inicio_2"
+    },
+    {
+      "Name": "A_Correct_bt_inicio_2",
+      "Code": "gml_Script_A_Correct_bt_inicio_2"
+    },
+    {
+      "Name": "TXT_cosas_lindas",
+      "Code": "gml_Script_TXT_cosas_lindas"
+    },
+    {
+      "Name": "AF_cosas_lindas",
+      "Code": "gml_Script_AF_cosas_lindas"
+    },
+    {
+      "Name": "A_Correct_bt_cosas_lindas",
+      "Code": "gml_Script_A_Correct_bt_cosas_lindas"
+    },
+    {
+      "Name": "TXT_clase",
+      "Code": "gml_Script_TXT_clase"
+    },
+    {
+      "Name": "AF_clase",
+      "Code": "gml_Script_AF_clase"
+    },
+    {
+      "Name": "Op_1_clase",
+      "Code": "gml_Script_Op_1_clase"
+    },
+    {
+      "Name": "Op_2_clase",
+      "Code": "gml_Script_Op_2_clase"
+    },
+    {
+      "Name": "TXT_Op_1_clase",
+      "Code": "gml_Script_TXT_Op_1_clase"
+    },
+    {
+      "Name": "AF_Op_1_clase",
+      "Code": "gml_Script_AF_Op_1_clase"
+    },
+    {
+      "Name": "IDLE_Op_1_clase",
+      "Code": "gml_Script_IDLE_Op_1_clase"
+    },
+    {
+      "Name": "TXT_Op_2_clase",
+      "Code": "gml_Script_TXT_Op_2_clase"
+    },
+    {
+      "Name": "AF_Op_2_clase",
+      "Code": "gml_Script_AF_Op_2_clase"
+    },
+    {
+      "Name": "IDLE_Op_2_clase",
+      "Code": "gml_Script_IDLE_Op_2_clase"
+    },
+    {
+      "Name": "IDLE_clase",
+      "Code": "gml_Script_IDLE_clase"
+    },
+    {
+      "Name": "scr_opciones",
+      "Code": "gml_Script_scr_opciones"
+    },
+    {
+      "Name": "scr_opciones_no_wrong",
+      "Code": "gml_Script_scr_opciones_no_wrong"
+    },
+    {
+      "Name": "TXT_intenta",
+      "Code": "gml_Script_TXT_intenta"
+    },
+    {
+      "Name": "AF_intenta",
+      "Code": "gml_Script_AF_intenta"
+    },
+    {
+      "Name": "scr_incorrecto",
+      "Code": "gml_Script_scr_incorrecto"
+    },
+    {
+      "Name": "scr_points",
+      "Code": "gml_Script_scr_points"
+    },
+    {
+      "Name": "scr_set_newquest",
+      "Code": "gml_Script_scr_set_newquest"
+    },
+    {
+      "Name": "scr_save",
+      "Code": "gml_Script_scr_save"
+    },
+    {
+      "Name": "scr_load",
+      "Code": "gml_Script_scr_load"
+    },
+    {
+      "Name": "scr_cat_creation",
+      "Code": "gml_Script_scr_cat_creation"
+    },
+    {
+      "Name": "script8",
+      "Code": null
+    },
+    {
+      "Name": "TXT_demo",
+      "Code": "gml_Script_TXT_demo"
+    },
+    {
+      "Name": "AF_demo",
+      "Code": "gml_Script_AF_demo"
+    },
+    {
+      "Name": "Op_1_demo",
+      "Code": "gml_Script_Op_1_demo"
+    },
+    {
+      "Name": "Op_2_demo",
+      "Code": "gml_Script_Op_2_demo"
+    },
+    {
+      "Name": "ExecuteShell1",
+      "Code": "gml_Script_ExecuteShell1"
+    }
+  ],
+  "Objects": [
+    {
+      "Index": 0,
+      "Name": "obj_controlador",
+      "Persistent": true,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_controlador_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_controlador_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_controlador_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_controlador_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_controlador_Other_4"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_controlador_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_controlador_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 1,
+      "Name": "obj_load_bar",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_bar_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_bar_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_bar_Draw_0"
+          ]
+        },
+        {
+          "Type": 12,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_bar_CleanUp_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_bar_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 2,
+      "Name": "obj_load_circle",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_circle_Step_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_circle_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 3,
+      "Name": "obj_transition",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_transition_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_transition_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_transition_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_transition_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_transition_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 4,
+      "Name": "test_ddlc",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_test_ddlc_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_test_ddlc_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_test_ddlc_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_test_ddlc_Draw_0"
+          ]
+        },
+        {
+          "Type": 12,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_test_ddlc_CleanUp_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_test_ddlc_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 5,
+      "Name": "obj_load",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_load_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_Step_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_load_Step_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 2,
+          "Code": [
+            "gml_Object_obj_load_Step_2"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_load_Other_10"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_load_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 6,
+      "Name": "sprites_load",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_sprites_load_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_sprites_load_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 7,
+          "Code": [
+            "gml_Object_sprites_load_Other_7"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_sprites_load_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 7,
+      "Name": "obj_2000",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_2000_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_2000_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_2000_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 7,
+          "Code": [
+            "gml_Object_obj_2000_Other_7"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_2000_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 8,
+      "Name": "obj_flags",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flags_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flags_Step_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_flags_Mouse_4"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_flags_Mouse_10"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flags_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flags_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 9,
+      "Name": "obj_hearth_menu",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hearth_menu_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hearth_menu_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_hearth_menu_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hearth_menu_Step_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hearth_menu_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 10,
+      "Name": "obj_spark",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_spark_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_spark_Step_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_spark_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 11,
+      "Name": "obj_get_name",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_get_name_Create_0"
+          ]
+        },
+        {
+          "Type": 1,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_get_name_Destroy_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_get_name_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_get_name_Alarm_1"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 2,
+          "Code": [
+            "gml_Object_obj_get_name_Alarm_2"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_get_name_Step_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_get_name_Mouse_4"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_get_name_Draw_0"
+          ]
+        },
+        {
+          "Type": 9,
+          "Subtype": 13,
+          "Code": [
+            "gml_Object_obj_get_name_KeyPress_13"
+          ]
+        },
+        {
+          "Type": 10,
+          "Subtype": 13,
+          "Code": [
+            "gml_Object_obj_get_name_KeyRelease_13"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_get_name_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 12,
+      "Name": "obj_flower",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flower_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flower_Step_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 7,
+          "Code": [
+            "gml_Object_obj_flower_Mouse_7"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_flower_Mouse_4"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_flower_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 13,
+      "Name": "obj_buttons",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_buttons_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_buttons_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_buttons_Step_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_buttons_Mouse_10"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 11,
+          "Code": [
+            "gml_Object_obj_buttons_Mouse_11"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_buttons_Mouse_4"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_buttons_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 14,
+      "Name": "obj_text_h",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_h_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_h_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_h_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_h_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 15,
+      "Name": "obj_game_bg",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_game_bg_Create_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_game_bg_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_game_bg_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 16,
+      "Name": "obj_giffany_game",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_game_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_game_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_game_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_game_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_game_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 17,
+      "Name": "obj_text_box",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_text_box_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_text_box_Other_10"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 11,
+          "Code": [
+            "gml_Object_obj_text_box_Other_11"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_text_box_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 18,
+      "Name": "obj_day_night",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_day_night_Create_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_day_night_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_day_night_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 19,
+      "Name": "obj_SPACE",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_SPACE_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_SPACE_Step_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_SPACE_Mouse_4"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_SPACE_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_SPACE_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 20,
+      "Name": "obj_giffany_mouth",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_mouth_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_mouth_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_mouth_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_mouth_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_mouth_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 21,
+      "Name": "obj_giffany_eyes",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_eyes_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_eyes_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_eyes_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_eyes_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_eyes_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 22,
+      "Name": "obj_opcion",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_opcion_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_opcion_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_opcion_Step_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_opcion_Step_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 2,
+          "Code": [
+            "gml_Object_obj_opcion_Step_2"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_opcion_Mouse_10"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 11,
+          "Code": [
+            "gml_Object_obj_opcion_Mouse_11"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_opcion_Mouse_4"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_opcion_Other_10"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_opcion_Draw_0"
+          ]
+        },
+        {
+          "Type": 9,
+          "Subtype": 13,
+          "Code": [
+            "gml_Object_obj_opcion_KeyPress_13"
+          ]
+        },
+        {
+          "Type": 9,
+          "Subtype": 82,
+          "Code": [
+            "gml_Object_obj_opcion_KeyPress_82"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_opcion_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 23,
+      "Name": "obj_gf_chibi",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gf_chibi_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gf_chibi_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gf_chibi_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 73,
+          "Code": [
+            "gml_Object_obj_gf_chibi_Draw_73"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_gf_chibi_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gf_chibi_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 24,
+      "Name": "obj_cat",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_cat_Create_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_cat_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_cat_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 25,
+      "Name": "obj_coin",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_coin_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_coin_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_coin_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 26,
+      "Name": "obj_heart_small",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_heart_small_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_heart_small_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_heart_small_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_heart_small_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_heart_small_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 27,
+      "Name": "obj_text_box_img",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_img_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_img_Step_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_text_box_img_Step_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 2,
+          "Code": [
+            "gml_Object_obj_text_box_img_Step_2"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_text_box_img_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 28,
+      "Name": "obj_life_min",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_life_min_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_life_min_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_life_min_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_life_min_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_life_min_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_life_min_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 29,
+      "Name": "obj_laught_controller",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_laught_controller_Create_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 4,
+          "Code": [
+            "gml_Object_obj_laught_controller_Mouse_4"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_laught_controller_Other_10"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_laught_controller_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 30,
+      "Name": "obj_gif_laugh",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gif_laugh_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gif_laugh_Step_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_gif_laugh_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 31,
+      "Name": "obj_mouse",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_mouse_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_mouse_Step_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_mouse_Step_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 2,
+          "Code": [
+            "gml_Object_obj_mouse_Step_2"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 53,
+          "Code": [
+            "gml_Object_obj_mouse_Mouse_53"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 56,
+          "Code": [
+            "gml_Object_obj_mouse_Mouse_56"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_mouse_Draw_64"
+          ]
+        },
+        {
+          "Type": 12,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_mouse_CleanUp_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_mouse_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 32,
+      "Name": "obj_hud_text",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hud_text_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hud_text_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_hud_text_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_hud_text_Step_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hud_text_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_hud_text_Other_10"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 11,
+          "Code": [
+            "gml_Object_obj_hud_text_Other_11"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_hud_text_Draw_64"
+          ]
+        },
+        {
+          "Type": 9,
+          "Subtype": 107,
+          "Code": [
+            "gml_Object_obj_hud_text_KeyPress_107"
+          ]
+        },
+        {
+          "Type": 9,
+          "Subtype": 109,
+          "Code": [
+            "gml_Object_obj_hud_text_KeyPress_109"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_hud_text_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 33,
+      "Name": "obj_giffany_2",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_2_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_2_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_2_Step_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_2_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 34,
+      "Name": "obj_giffany_anim_frame",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_anim_frame_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_anim_frame_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_anim_frame_Step_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_giffany_anim_frame_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 35,
+      "Name": "obj_camera",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_camera_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_camera_Step_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_camera_Step_0"
+          ]
+        },
+        {
+          "Type": 5,
+          "Subtype": 13,
+          "Code": [
+            "gml_Object_obj_camera_Keyboard_13"
+          ]
+        },
+        {
+          "Type": 5,
+          "Subtype": 107,
+          "Code": [
+            "gml_Object_obj_camera_Keyboard_107"
+          ]
+        },
+        {
+          "Type": 5,
+          "Subtype": 109,
+          "Code": [
+            "gml_Object_obj_camera_Keyboard_109"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_camera_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 36,
+      "Name": "obj_open_window",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_open_window_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_open_window_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_open_window_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_open_window_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_open_window_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_open_window_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 37,
+      "Name": "obj_programers",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_programers_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_programers_Alarm_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 1,
+          "Code": [
+            "gml_Object_obj_programers_Alarm_1"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_programers_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 7,
+          "Code": [
+            "gml_Object_obj_programers_Other_7"
+          ]
+        },
+        {
+          "Type": 9,
+          "Subtype": 32,
+          "Code": [
+            "gml_Object_obj_programers_KeyPress_32"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_programers_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 38,
+      "Name": "obj_no_soy",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_no_soy_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_no_soy_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_no_soy_Step_0"
+          ]
+        },
+        {
+          "Type": 12,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_no_soy_CleanUp_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_no_soy_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 39,
+      "Name": "obj_special",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_special_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_special_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_special_Step_0"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 5,
+          "Code": [
+            "gml_Object_obj_special_Other_5"
+          ]
+        },
+        {
+          "Type": 7,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_special_Other_10"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_special_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 40,
+      "Name": "obj_example",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_example_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_example_Alarm_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_example_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 41,
+      "Name": "obj_control",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_control_Create_0"
+          ]
+        },
+        {
+          "Type": 2,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_control_Alarm_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 2,
+          "Code": [
+            "gml_Object_obj_control_Step_2"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_control_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_control_Draw_0"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_control_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 42,
+      "Name": "obj_exit",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_exit_Create_0"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 10,
+          "Code": [
+            "gml_Object_obj_exit_Mouse_10"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 11,
+          "Code": [
+            "gml_Object_obj_exit_Mouse_11"
+          ]
+        },
+        {
+          "Type": 6,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_exit_Mouse_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 64,
+          "Code": [
+            "gml_Object_obj_exit_Draw_64"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_exit_PreCreate_0"
+          ]
+        }
+      ]
+    },
+    {
+      "Index": 43,
+      "Name": "obj_backgorund_hud",
+      "Persistent": false,
+      "Parent": null,
+      "Events": [
+        {
+          "Type": 0,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_backgorund_hud_Create_0"
+          ]
+        },
+        {
+          "Type": 3,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_backgorund_hud_Step_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_backgorund_hud_Draw_0"
+          ]
+        },
+        {
+          "Type": 8,
+          "Subtype": 73,
+          "Code": [
+            "gml_Object_obj_backgorund_hud_Draw_73"
+          ]
+        },
+        {
+          "Type": 14,
+          "Subtype": 0,
+          "Code": [
+            "gml_Object_obj_backgorund_hud_PreCreate_0"
+          ]
+        }
+      ]
+    }
+  ],
+  "Rooms": [
+    {
+      "Index": 0,
+      "Name": "room_inicio",
+      "Width": 1005,
+      "Height": 600,
+      "Speed": 0,
+      "CreationCode": null,
+      "Instances": [
+        {
+          "InstanceID": 100001,
+          "Object": "obj_load",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100002,
+          "Object": "obj_controlador",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100003,
+          "Object": "obj_load_bar",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100004,
+          "Object": "obj_load_circle",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100000,
+          "Object": "sprites_load",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 1,
+      "Name": "rm_intro",
+      "Width": 1005,
+      "Height": 600,
+      "Speed": 0,
+      "CreationCode": null,
+      "Instances": [
+        {
+          "InstanceID": 100005,
+          "Object": "obj_2000",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 2,
+      "Name": "rm_idiom",
+      "Width": 1005,
+      "Height": 600,
+      "Speed": 0,
+      "CreationCode": "gml_Room_rm_idiom_Create",
+      "Instances": [
+        {
+          "InstanceID": 100019,
+          "Object": "obj_flags",
+          "CreationCode": "gml_RoomCC_rm_idiom_0_Create"
+        },
+        {
+          "InstanceID": 100020,
+          "Object": "obj_flags",
+          "CreationCode": "gml_RoomCC_rm_idiom_1_Create"
+        },
+        {
+          "InstanceID": 100021,
+          "Object": "obj_flags",
+          "CreationCode": "gml_RoomCC_rm_idiom_2_Create"
+        },
+        {
+          "InstanceID": 100022,
+          "Object": "obj_flags",
+          "CreationCode": "gml_RoomCC_rm_idiom_3_Create"
+        },
+        {
+          "InstanceID": 100009,
+          "Object": "obj_mouse",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100006,
+          "Object": "obj_gf_chibi",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100007,
+          "Object": "obj_hearth_menu",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100008,
+          "Object": "obj_hearth_menu",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100012,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100013,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100015,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100016,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100017,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100018,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100010,
+          "Object": "obj_transition",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100014,
+          "Object": "obj_spark",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100011,
+          "Object": "obj_flower",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100023,
+          "Object": "obj_exit",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 3,
+      "Name": "rm_menu",
+      "Width": 1005,
+      "Height": 600,
+      "Speed": 0,
+      "CreationCode": "gml_Room_rm_menu_Create",
+      "Instances": [
+        {
+          "InstanceID": 100026,
+          "Object": "obj_buttons",
+          "CreationCode": "gml_RoomCC_rm_menu_0_Create"
+        },
+        {
+          "InstanceID": 100027,
+          "Object": "obj_buttons",
+          "CreationCode": "gml_RoomCC_rm_menu_1_Create"
+        },
+        {
+          "InstanceID": 100028,
+          "Object": "obj_buttons",
+          "CreationCode": "gml_RoomCC_rm_menu_2_Create"
+        },
+        {
+          "InstanceID": 100029,
+          "Object": "obj_transition",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100025,
+          "Object": "obj_mouse",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100024,
+          "Object": "obj_exit",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 4,
+      "Name": "rm_history",
+      "Width": 2100,
+      "Height": 711,
+      "Speed": 0,
+      "CreationCode": "gml_Room_rm_history_Create",
+      "Instances": [
+        {
+          "InstanceID": 100030,
+          "Object": "obj_text_h",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100031,
+          "Object": "obj_transition",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 5,
+      "Name": "rm_game",
+      "Width": 1005,
+      "Height": 600,
+      "Speed": 0,
+      "CreationCode": "gml_Room_rm_game_Create",
+      "Instances": [
+        {
+          "InstanceID": 100047,
+          "Object": "obj_game_bg",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100045,
+          "Object": "obj_giffany_game",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100041,
+          "Object": "obj_opcion",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100042,
+          "Object": "obj_opcion",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100043,
+          "Object": "obj_opcion",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100044,
+          "Object": "obj_opcion",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100037,
+          "Object": "obj_day_night",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100036,
+          "Object": "obj_hud_text",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100038,
+          "Object": "obj_heart_small",
+          "CreationCode": "gml_RoomCC_rm_game_0_Create"
+        },
+        {
+          "InstanceID": 100039,
+          "Object": "obj_heart_small",
+          "CreationCode": "gml_RoomCC_rm_game_1_Create"
+        },
+        {
+          "InstanceID": 100034,
+          "Object": "obj_transition",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100035,
+          "Object": "obj_laught_controller",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100033,
+          "Object": "obj_mouse",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100032,
+          "Object": "obj_exit",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100040,
+          "Object": "obj_backgorund_hud",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100046,
+          "Object": "obj_giffany_2",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 6,
+      "Name": "rm_test",
+      "Width": 1024,
+      "Height": 768,
+      "Speed": 0,
+      "CreationCode": null,
+      "Instances": [
+        {
+          "InstanceID": 100048,
+          "Object": "test_ddlc",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 7,
+      "Name": "room_test_giffany",
+      "Width": 1280,
+      "Height": 720,
+      "Speed": 0,
+      "CreationCode": null,
+      "Instances": [
+        {
+          "InstanceID": 100049,
+          "Object": "obj_giffany_anim_frame",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100050,
+          "Object": "obj_camera",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100051,
+          "Object": "obj_open_window",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100052,
+          "Object": "obj_programers",
+          "CreationCode": null
+        }
+      ]
+    },
+    {
+      "Index": 8,
+      "Name": "rm_tests",
+      "Width": 1005,
+      "Height": 600,
+      "Speed": 0,
+      "CreationCode": null,
+      "Instances": [
+        {
+          "InstanceID": 100054,
+          "Object": "sprites_load",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100055,
+          "Object": "obj_load_bar",
+          "CreationCode": null
+        },
+        {
+          "InstanceID": 100056,
+          "Object": "obj_load_circle",
+          "CreationCode": null
+        }
+      ]
+    }
+  ],
+  "Functions": [
+    "instance_deactivate_object",
+    "instance_activate_object",
+    "audio_exists",
+    "scr_save",
+    "scr_opciones",
+    "scr_points",
+    "scr_set_newquest",
+    "scr_opciones_no_wrong",
+    "choose",
+    "instance_create_layer",
+    "floor",
+    "instance_destroy",
+    "ini_open",
+    "ini_write_real",
+    "ini_write_string",
+    "ini_close",
+    "file_exists",
+    "ini_read_real",
+    "ini_read_string",
+    "random_range",
+    "shell_do",
+    "game_end",
+    "audio_stop_all",
+    "room_goto",
+    "external_define",
+    "external_call",
+    "external_free",
+    "keyboard_clear",
+    "mouse_clear",
+    "scr_load",
+    "irandom_range",
+    "alarm_set",
+    "event_inherited",
+    "make_color_rgb",
+    "draw_set_color",
+    "draw_rectangle",
+    "draw_self",
+    "room_goto_next",
+    "file_text_open_read",
+    "file_text_read_real",
+    "file_text_close",
+    "string",
+    "draw_text",
+    "view_set_camera",
+    "event_user",
+    "min",
+    "window_center",
+    "display_set_gui_size",
+    "window_set_size",
+    "display_get_gui_height",
+    "display_get_gui_width",
+    "surface_resize",
+    "audio_play_sound",
+    "instance_exists",
+    "instance_create_depth",
+    "place_meeting",
+    "draw_sprite_ext",
+    "mouse_check_button_pressed",
+    "string_length",
+    "keyboard_check",
+    "string_copy",
+    "draw_set_font",
+    "draw_set_halign",
+    "draw_set_valign",
+    "string_upper",
+    "draw_text_transformed",
+    "path_end",
+    "path_start",
+    "draw_text_ext",
+    "asset_get_index",
+    "script_execute",
+    "audio_resume_sound",
+    "string_char_at",
+    "keyboard_check_pressed",
+    "script_exists",
+    "scr_incorrecto",
+    "audio_is_playing",
+    "scr_cat_creation",
+    "audio_pause_sound",
+    "string_width",
+    "sprite_get_width",
+    "layer_hspeed",
+    "window_set_position",
+    "show_debug_message",
+    "audio_sound_gain",
+    "execute_shell",
+    "window_handle",
+    "window_get_height",
+    "window_get_width",
+    "bwindow_init",
+    "bwindow_reset",
+    "bwindow_in_front",
+    "bwindow_not_front",
+    "os_is_paused",
+    "string_hash_to_newline",
+    "gpu_set_blendenable",
+    "gpu_set_colorwriteenable",
+    "draw_set_alpha",
+    "gpu_set_blendmode_ext",
+    "gpu_set_blendmode"
+  ],
+  "Extensions": [
+    "WinDev",
+    "ExecuteShell",
+    "Borderless_Windowed"
+  ],
+  "Errors": []
+}

@@ -1,0 +1,55 @@
+{
+  "method": "Static analysis of decompiled GML cross-checked with assembly; arithmetic calculations, not execution in the GameMaker runner.",
+  "backgroundDrawCalls": [
+    {
+      "steps": 0,
+      "movement": 0,
+      "backgroundDrawCalls": 40
+    },
+    {
+      "steps": 18000,
+      "movement": -4500,
+      "backgroundDrawCalls": 1480
+    },
+    {
+      "steps": 36000,
+      "movement": -9000,
+      "backgroundDrawCalls": 5110
+    }
+  ],
+  "damageDecrease": {
+    "before": 5,
+    "amount": 10,
+    "after": -5
+  },
+  "damageIncrease": {
+    "before": 90,
+    "amount": 25,
+    "after": 115
+  },
+  "hudDeath": {
+    "globalHealth": 0.5799709402080584,
+    "hudHealthBefore": 1,
+    "hudHealthAfter": 0,
+    "lifeLossScheduled": true
+  },
+  "healthRegeneration": {
+    "before": 99,
+    "damage": 0,
+    "after": 104
+  },
+  "dialog": {
+    "script": "TXT_Op_1_clase",
+    "maxTextIndex": 4,
+    "finalIndex": 3,
+    "unreachableIndex": 4
+  },
+  "missingBundledPaths": [
+    "love u.txt",
+    "check ddlc.bat"
+  ],
+  "actualBundledPaths": [
+    "Misc/love u.txt",
+    "Misc/check ddlc.bat"
+  ]
+}

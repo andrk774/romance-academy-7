@@ -1,0 +1,12 @@
+audio_play_sound(snd_fondo_frame, 15, true);
+view_radius = 200;
+wall_l_locked = 0;
+wall_r_locked = 0;
+wall_u_locked = 0;
+wall_d_locked = 0;
+wall_l = 0;
+wall_r = room_width;
+wall_u = 0;
+wall_d = room_height;
+view_enabled = true;
+view_visible = true;

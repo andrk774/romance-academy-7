@@ -1,0 +1,13 @@
+{
+    "Apk":  "RomanceAcademy7-android.apk",
+    "SizeBytes":  112991566,
+    "SHA256":  "B31E84D6F1B15CD1AD58F5185F08E8636A4C055936E118BE497131DDE549010C",
+    "MatchedAssets":  684,
+    "SpriteFrames":  651,
+    "UncompressedWavFiles":  28,
+    "MinSdk":  26,
+    "TargetSdk":  36,
+    "RequestedPermissions":  0,
+    "MainActivity":  "academy.MainActivity",
+    "DeviceRuntimeTested":  false
+}

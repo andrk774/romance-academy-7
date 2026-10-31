@@ -1,0 +1,36 @@
+# Local signing material and credentials
+**/signing/
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+
+# Tool downloads, generated intermediates, local publication staging
+bytecode-review/tools/
+bytecode-review/*.log
+java-port/tools/*.log
+java-port/build/
+java-port/dist/
+android-port/build/
+android-port/dist/
+publish/
+*.class
+*.log
+.review-check-*/
+
+# Original Windows binaries are distributed together as a release ZIP
+/data.win
+/*.exe
+/*.dll
+
+# Editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

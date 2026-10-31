@@ -1,0 +1,1514 @@
+prototype
+@@array@@
+arguments
+idioma
+ES
+Ja Ja.
+text
+Eres divertido.
+EN
+Haha.
+You are so funny.
+RU
+Ты такой смешной.
+Você é muito divertido.
+voz
+final
+fuente
+velocidad
+saltar
+chibi
+comenzar
+image_index
+alarm
+laught
+interactive
+argument0
+Linea
+sprite_index
+image_speed
+instance_deactivate_object
+instance_activate_object
+¡Oh!, ¿Hola que tal?
+Mi nombre es Giffany.
+Soy una estudiante universitaria.
+¿Me ayudarías a cargar mis libros?
+Oh !, Hello how are you?
+My name is Giffany.
+I am a university student.
+You help me to carry my books?
+О!, Привет, как ты?
+Меня зовут Giffany.
+Я студент колледжа.
+Помоги мне нести мои книги?
+Oh!, Olá, como vai você?
+Meu nome é Giffany.
+Eu sou um estudante universitário.
+Você me ajudar a carregar meus livros?
+sonido
+linea
+audio_exists
+scr
+AF
+scr_save
+Por supuesto.
+opcion_1
+¡No puedo esperar!, ¡Tengamos una cita!
+opcion_2
+¡Hey mira un calamar!
+opcion_3
+Of course.
+I can not wait !, Let's have a date!
+Hey look a squid!
+Конечно.
+Я не могу ждать!, Давайте дату!
+Эй, смотри кальмаров!
+Claro.
+Eu não posso esperar!, Vamos ter um encontro!
+Ei, olha uma lula!
+inicio
+scr_opciones
+scr_points
+inicio_2
+scr_set_newquest
+¡Muchas gracias!, eres tan amable.
+Y dime, ¿de qué te gustaría hablar ahora?
+Thank you !, so kind.
+And tell me, what you want to talk now?
+Спасибо!, Так добро.
+И скажите мне, что вы хотите сейчас говорить?
+Obrigado!, Tão amável.
+E diga-me, o que você quer falar agora?
+Tus intereses.
+¡¡¡SAMURÁIS!!!
+¡CALAMARES!
+Your interests.
+ 'Samurais !!!
+SQUID
+Ваши интересы.'
+Самураи !!!
+СКВИД
+Seus interesses.
+LULA
+cosas_lindas
+Me gustan las cosas lindas, como los gatitos y los perritos.
+¿Y a ti?
+I like nice things, like kittens and puppies.
+And you?
+Я люблю красивые вещи, как котята и щенки.
+А ты?
+Eu gosto de coisas agradáveis, como gatos e cachorros.
+E você?
+Me gustan mucho las mascotas
+¡¿YA DIJE CALAMARES?!
+¡Ranas!
+I really like pets
+Did I mention squid ?!
+Frogs!
+Я очень люблю домашних животных
+Я уже говорил, кальмары?!
+Лягушки!
+Eu realmente gosto de animais de estimação
+Eu mencionei lula?!
+Rãs!
+clase
+¡Eso es adorable!
+Oh, por cierto...
+¿Debes ser nuevo en la escuela verdad?
+Yo estoy en la clase 3-A, ¿Y tú?
+That's adorable!
+Oh by the way...
+You must be new in the truth school?
+I'm in Class 3-A, how about you?
+Это восхитительно!
+О, кстати ...
+Вы должны быть новыми в школе правда?
+Я в классе 3-А, как насчет вас?
+Isso é adorável!
+Oh, pelo caminho ...
+Você deve ser novo na escola a verdade?
+Eu sou da classe 3-A, e você?
+No sé cuál es mi clase.
+También soy de la clase 3-A.
+I do not know what my class.
+I am also in class 3-A.
+Я не знаю, что мой класс.
+Я тоже в классе 3-A
+Eu não sei o que a minha classe.
+Eu também estou na classe 3-A.
+
+scr_opciones_no_wrong
+Op_1_clase
+Op_2_clase
+Oh, ya veo...
+Hmmm... Entonces...
+¡Ya se! ¡Vamos a preguntar!
+Tengo tiempo libre de todas formas.
+¿Que dices?
+Oh now I see...
+Hmmm ... Then ...
+I know! Let's ask!
+I have free time anyway.
+How about?
+О, я вижу ...
+Хм ... Тогда ...
+Я знаю! Давайте спросим!
+У меня есть свободное время, так или иначе.
+Что ты думаешь?
+Oh, eu vejo ...
+Hmmm ... Então ...
+Eu sei! Vamos perguntar!
+Eu tenho tempo livre de qualquer maneira.
+o que você acha
+demo
+¡¿En Serio?!, ¡Wow! 
+Estamos en la misma clase.
+Espero que nos llevemos muy bien!
+Seriously wow! 
+We are in the same class.
+Hope we get along very well!
+Действительно? Отлично!
+Мы в одном классе
+Я надеюсь, что мы хорошо проведем время!
+Realmente?!, Uau!
+Estamos na mesma classe.
+Eu espero que tomemos ótimo!
+num_op
+argument1
+op1
+argument2
+op2
+argument3
+op3
+argument4
+activo
+op
+choose
+opcion
+1
+numero
+correcto
+2
+3
+no_wrong
+Op_1_
+script
+Op_2_
+Op_3_
+Tranquilo, prueba otra vez.
+That's okay , try again.
+Тихий, попробуйте еще раз.
+Calma, tente novamente.
+Dialoge
+instance_create_layer
+intenta
+love_points
+points_percent
+points
+carisma
+damage
+power_ups
+floor
+percent
+salud
+health_percent
+quest
+instance_destroy
+set_alarm
+Data.ini
+ini_open
+combo
+Combo
+Data
+ini_write_real
+Love_points
+Health
+vidas
+Lifes
+Charisma
+Damage
+Power_ups
+day
+Day
+hour
+Hour
+minutes
+Minutes
+Quest
+Chaper
+ini_write_string
+chaper
+ini_close
+file_exists
+ini_read_real
+ini_read_string
+Cat
+random_range
+Bueno, este es el final de la demo.
+Espero que te haya gustado estar conmigo.
+Mi creador se esforzó mucho para esto.
+Así que...
+¡Gracias por jugar!
+Well, this is the end of the demo.
+I hope you found liked to be with me.
+My creator worked hard for this.
+So...
+Thanks for playing!
+Ну, это конец демки.
+Я надеюсь, что вы нашли нравилось быть со мной.
+Мой Создатель трудился для этого.
+Так ...
+Спасибо за игру!
+Bem, esse é o fim da demo.
+Eu espero que você encontrou gostava de estar comigo.
+Meu criador trabalhou duro para isso.
+Assim que...
+Obrigado por jogar!
+Salir
+Reiniciar
+Get out
+Restart
+выход
+перезагружать
+saída
+reinicialização
+working_directory
+love u.txt
+open
+shell_do
+game_end
+audio_stop_all
+room_goto
+os_type
+argument_count
+argument
+ExecuteShell
+ExecuteShell.dll
+external_define
+external_call
+ExecuteShell_result
+ExecuteShellEx
+external_free
+keyboard_lastkey
+keyboard_clear
+mouse_lastbutton
+mouse_clear
+ExecuteShell.dylib
+ExecuteShell.so
+scr_load
+old_quest
+textbox
+Interfaz.ini
+Idioma
+Interfaz
+Nombre
+Datos
+Name
+irandom_range
+dado
+room
+alarm_set
+divertido
+event_inherited
+load_charge
+make_color_rgb
+color1
+color2
+draw_set_color
+y
+sprite_height
+x
+sprite_width
+draw_rectangle
+draw_self
+image_angle
+out
+iniciar
+image_alpha
+room_width
+image_xscale
+room_height
+image_yscale
+room_goto_next
+monika
+GMS
+Unity
+check ddlc.bat
+DDLC/monika.txt
+file_text_open_read
+monikatx
+file_text_read_real
+file_text_close
+Programs/GMS.txt
+GMStx
+Programs/unity.txt
+Unitytx
+DDLC.py
+DDLC. py = Copiado
+Monika = 
+string
+
+GMS = 
+
+Unity = 
+draw_text
+No copiado
+W
+H
+al
+WW
+HH
+Load
+view_camera
+view_current
+view_set_camera
+event_user
+bW
+bH
+aspect
+min
+h
+w
+window_center
+display_set_gui_size
+window_set_size
+display_get_gui_height
+display_get_gui_width
+application_surface
+surface_resize
+sprite
+sprites_total
+alarm_s
+audio_play_sound
+instance_exists
+depth
+instance_create_depth
+transicion
+place_meeting
+draw_sprite_ext
+angle
+decrease
+mouse_check_button_pressed
+alpha
+Text
+|
+digit
+confirmado
+save
+set
+active
+draw
+.
+image_blend
+interfaz.ini
+Ingresa tu nombre:
+nombre
+Presione ENTER para confirmar.
+confirmacion
+Enter your name:
+Press ENTER to confirm.
+Введите свое имя:
+Нажмите ENTER для подтверждения.
+Digite seu nome:
+Pressione ENTER para confirmar.
+string_length
+lenght
+keyboard_check
+keyboard_string
+string_copy
+draw_set_font
+draw_set_halign
+draw_set_valign
+string_upper
+draw_text_transformed
+¿Estás seguro?, no podrás cambiarlo después.
+Are you sure ?, can not change it later.
+Вы уверены, что?, Не можете изменить его позже.
+Tem certeza?, Não pode alterá-lo mais tarde.
+path
+Y
+path_end
+path_start
+tipo
+Cuando los pétalos de los cerezos de la academia del romance florecen...
+Todo puede pasar.
+when the cherry petals of the romance magic academy bloom...
+Anthyding can hadplen.
+Когда цветут вишневые лепестки Академии Романтики...
+Все, что может случиться.
+Quando as pétalas da Academia de Romance florescem...
+Tudo pode acontecer.
+num
+transition
+draw_text_ext
+letra
+text_draw
+caracteres
+fin_m
+undefined
+TXT_
+asset_get_index
+script_execute
+audio_resume_sound
+string_char_at
+keyboard_check_pressed
+AF_
+AF_script
+script_exists
+IDLE_
+IDLE_script
+press
+old_letra
+?
+!
+¡
+,
+ 
+M
+N
+B
+P
+V
+C
+S
+X
+Z
+A
+E
+G
+J
+K
+Q
+T
+D
+I
+L
+Ñ
+R
+O
+U
+F
+close
+anim
+mus_play
+0
+Defecto
+A_Correct_bt_
+scr_incorrecto
+audio_is_playing
+X1
+X2
+Y1
+Y2
+scr_cat_creation
+audio_pause_sound
+hearth
+direction
+speed
+vspeed
+Points
+pos
+h_x1
+h_x2
+gravity
+click_count
+mouse_x
+mouse_y
+p_ups
+h_sub
+carisma_up
+pos_salud
+pos_damage
+pos_carisma
+pos_p_ups
+pos_x_old
+pos_salud_y
+pos_damage_y
+pos_carisma_y
+pos_p_ups_y
+old_y_carisma
+old_y_salud
+old_y_damage
+old_y_p_ups
+PUNTOS DE AMOR
+PT
+CARISMA
+CA
+SALUD
+SA
+VIDA
+VI
+DAÑO
+DA
+POWER UPS
+PU
+DÍA
+DI
+HORA
+HO
+LOVE POINTS
+CHARISMA
+HEALTH
+LIFES
+DAMAGE
+DAY
+HOUR
+life_color
+string_width
+sprite_get_width
+%
+id
+move
+Background
+layer_hspeed
+Position= 
+, 
+debug
+view_radius
+layer
+wall_l_locked
+wall_r_locked
+wall_u_locked
+wall_d_locked
+wall_l
+wall_r
+wall_u
+wall_d
+view_enabled
+view_visible
+mini
+obj
+view_xview
+view_yview
+window_set_position
+view_wview
+view_hview
+show_debug_message
+Abrir Explorador.
+"C:\Windows\explorer.exe"
+\Misc\love u.txt
+\Misc\eye.gif
+\Misc\hola.bat
+\Misc\hi.bat
+spd
+s
+audio_sound_gain
+"C:\Windows\System32\notepad.exe" "
+\example.txt"
+execute_shell
+"C:\Windows\System32\calc.exe"
+open "/System/Applications/TextEdit.app" "
+/example.txt"
+"/System/Applications/Calculator.app/Contents/MacOS/Calculator"
+"/usr/bin/gedit" "
+"/usr/bin/gnome-calculator"
+is_border
+init_window
+window_handle
+window_get_height
+window_get_width
+bwindow_init
+bwindow_reset
+bwindow_in_front
+bwindow_not_front
+os_is_paused
+'Enter' to Switch, 'Esc' to Exit
+string_hash_to_newline
+room_h
+room_w
+movement
+gpu_set_blendenable
+gpu_set_colorwriteenable
+draw_set_alpha
+gpu_set_blendmode_ext
+gpu_set_blendmode
+Academy of Romance 7
+default
+Academy_of_Romance_7
+Romance Academy 7
+@@SleepMargin
+10
+@@DrawColour
+4294967295
+WinDev
+GMS-WinDev.dll
+delay
+shell_execute
+shell_execute_at
+file_text_get
+file_text_put
+window_set_caption_ext
+get_color_win
+file_copy_win
+shell_do_at
+shell_do_ext
+Borderless_Windowed
+borderless_window.dll
+snd_inicio_1
+snd_inicio_2
+snd_inicio_3
+snd_inicio_4
+snd_inicio_2_1
+snd_inicio_2_2
+snd_fondo_frame
+snd_programers
+snd_special
+snd_no_soy
+snd_programers_en
+snd_no_soy_en
+snd_special_en
+snd_otra_vez
+mus_menu
+mus_game
+mus_history
+mus_menu_len
+snd_fail
+snd_correct
+snd_2000fx
+snd_wosh
+snd_ping
+snd_select
+snd_error
+snd_shine
+snd_clack
+snd_ladridos
+audiogroup_default
+spr_intro
+spr_glow
+spr_2000_2
+spr_2000
+spr_menu
+spr_bt_start
+spr_bt_sh
+spr_bt_quit
+spr_hi_bg
+spr_hud
+spr_giffany_1
+spr_laught
+spr_giffany_eyes_1
+spr_gf_mouth_1
+spr_game_bg
+spr_text_box
+spr_space
+spr_tap
+spr_opcion
+spr_hert
+spr_giffany_chibi
+spr_cato
+spr_moneda
+spr_load
+spr_white
+spr_day
+spr_hearth_s
+spr_background
+spr_m_hud
+spr_mouse
+spr_flags
+bkground_menu_sharedassets1_assets_14
+Spr_spark
+spr_flower
+spr_giffany_walk
+sprite18
+ezgif_1_fab5adde94ca
+spr_special_action
+spr_no_soy
+sprite40
+sprite11
+spr_excited
+spr_talk_front
+spr_load_bar
+spr_load_circle
+pth_bt
+TXT_divertido
+AF_divertido
+IDLE_divertido
+TXT_inicio
+AF_inicio
+A_Correct_bt_inicio
+TXT_inicio_2
+AF_inicio_2
+A_Correct_bt_inicio_2
+TXT_cosas_lindas
+AF_cosas_lindas
+A_Correct_bt_cosas_lindas
+TXT_clase
+AF_clase
+TXT_Op_1_clase
+AF_Op_1_clase
+IDLE_Op_1_clase
+TXT_Op_2_clase
+AF_Op_2_clase
+IDLE_Op_2_clase
+IDLE_clase
+TXT_intenta
+AF_intenta
+script8
+TXT_demo
+AF_demo
+Op_1_demo
+Op_2_demo
+ExecuteShell1
+ShaderTest
+#define LOWPREC lowp
+#define	MATRIX_VIEW 					0
+#define	MATRIX_PROJECTION 				1
+#define	MATRIX_WORLD 					2
+#define	MATRIX_WORLD_VIEW 				3
+#define	MATRIX_WORLD_VIEW_PROJECTION 	4
+#define	MATRICES_MAX					5
+
+uniform mat4 gm_Matrices[MATRICES_MAX]; 
+
+uniform bool gm_LightingEnabled;
+uniform bool gm_VS_FogEnabled;
+uniform float gm_FogStart;
+uniform float gm_RcpFogRange;
+
+#define MAX_VS_LIGHTS	8
+#define MIRROR_WIN32_LIGHTING_EQUATION
+
+
+//#define	MAX_VS_LIGHTS					8
+uniform vec4   gm_AmbientColour;							// rgb=colour, a=1
+uniform vec4   gm_Lights_Direction[MAX_VS_LIGHTS];		// normalised direction
+uniform vec4   gm_Lights_PosRange[MAX_VS_LIGHTS];			// X,Y,Z position,  W range
+uniform vec4   gm_Lights_Colour[MAX_VS_LIGHTS];			// rgb=colour, a=1
+
+float CalcFogFactor(vec4 pos)
+{
+	if (gm_VS_FogEnabled)
+	{
+		vec4 viewpos = gm_Matrices[MATRIX_WORLD_VIEW] * pos;
+		float fogfactor = ((viewpos.z - gm_FogStart) * gm_RcpFogRange);
+		return fogfactor;
+	}
+	else
+	{
+		return 0.0;
+	}
+}
+
+vec4 DoDirLight(vec3 ws_normal, vec4 dir, vec4 diffusecol)
+{
+	float dotresult = dot(ws_normal, dir.xyz);
+	dotresult = max(0.0, dotresult);
+
+	return dotresult * diffusecol;
+}
+
+vec4 DoPointLight(vec3 ws_pos, vec3 ws_normal, vec4 posrange, vec4 diffusecol)
+{
+	vec3 diffvec = ws_pos - posrange.xyz;
+	float veclen = length(diffvec);
+	diffvec /= veclen;	// normalise
+#ifdef MIRROR_WIN32_LIGHTING_EQUATION
+	// This is based on the Win32 D3D and OpenGL falloff model, where:
+	// Attenuation = 1.0f / (factor0 + (d * factor1) + (d*d * factor2))
+	// For some reason, factor0 is set to 0.0f while factor1 is set to 1.0f/lightrange (on both D3D and OpenGL)
+	// This'll result in no visible falloff as 1.0f / (d / lightrange) will always be larger than 1.0f (if the vertex is within range)
+	float atten = 1.0 / (veclen / posrange.w);
+	if (veclen > posrange.w)
+	{
+		atten = 0.0;
+	}
+#else
+	float atten = clamp( (1.0 - (veclen / posrange.w)), 0.0, 1.0);		// storing 1.0f/range instead would save a rcp
+#endif
+	float dotresult = dot(ws_normal, diffvec);
+	dotresult = max(0.0, dotresult);
+
+	return dotresult * atten * diffusecol;
+}
+
+vec4 DoLighting(vec4 vertexcolour, vec4 objectspacepos, vec3 objectspacenormal)
+{
+	if (gm_LightingEnabled)
+	{
+		// Normally we'd have the light positions\\directions back-transformed from world to object space
+		// But to keep things simple for the moment we'll just transform the normal to world space
+		vec4 objectspacenormal4 = vec4(objectspacenormal, 0.0);
+		vec3 ws_normal;
+		ws_normal = (gm_Matrices[MATRIX_WORLD_VIEW] * objectspacenormal4).xyz;
+		ws_normal = -normalize(ws_normal);
+
+		vec3 ws_pos;
+		ws_pos = (gm_Matrices[MATRIX_WORLD] * objectspacepos).xyz;
+
+		// Accumulate lighting from different light types
+		vec4 accumcol = vec4(0.0, 0.0, 0.0, 0.0);		
+		for(int i = 0; i < MAX_VS_LIGHTS; i++)
+		{
+			accumcol += DoDirLight(ws_normal, gm_Lights_Direction[i], gm_Lights_Colour[i]);
+		}
+
+		for(int i = 0; i < MAX_VS_LIGHTS; i++)
+		{
+			accumcol += DoPointLight(ws_pos, ws_normal, gm_Lights_PosRange[i], gm_Lights_Colour[i]);
+		}
+
+		accumcol *= vertexcolour;
+		accumcol += gm_AmbientColour;
+		accumcol = min(vec4(1.0, 1.0, 1.0, 1.0), accumcol);
+		accumcol.a = vertexcolour.a;
+		return accumcol;
+	}
+	else
+	{
+		return vertexcolour;
+	}
+}
+
+#define _YY_GLSLES_ 1
+//
+// Simple passthrough vertex shader
+//
+attribute vec3 in_Position;                  // (x,y,z)
+//attribute vec3 in_Normal;                  // (x,y,z)     unused in this shader.
+attribute vec4 in_Colour;                    // (r,g,b,a)
+attribute vec2 in_TextureCoord;              // (u,v)
+
+varying vec2 v_vTexcoord;
+varying vec4 v_vColour;
+
+void main()
+{
+    vec4 object_space_pos = vec4( in_Position.x, in_Position.y, in_Position.z, 1.0);
+    gl_Position = gm_Matrices[MATRIX_WORLD_VIEW_PROJECTION] * object_space_pos;
+    
+    v_vColour = in_Colour;
+    v_vTexcoord = in_TextureCoord;
+}
+
+precision mediump float;
+#define LOWPREC lowp
+// Uniforms look like they're shared between vertex and fragment shaders in GLSL, so we have to be careful to avoid name clashes
+
+uniform sampler2D gm_BaseTexture;
+
+uniform bool gm_PS_FogEnabled;
+uniform vec4 gm_FogColour;
+uniform bool gm_AlphaTestEnabled;
+uniform float gm_AlphaRefValue;
+
+void DoAlphaTest(vec4 SrcColour)
+{
+	if (gm_AlphaTestEnabled)
+	{
+		if (SrcColour.a <= gm_AlphaRefValue)
+		{
+			discard;
+		}
+	}
+}
+
+void DoFog(inout vec4 SrcColour, float fogval)
+{
+	if (gm_PS_FogEnabled)
+	{
+		SrcColour = mix(SrcColour, gm_FogColour, clamp(fogval, 0.0, 1.0)); 
+	}
+}
+
+#define _YY_GLSLES_ 1
+//
+// Simple passthrough fragment shader
+//
+varying vec2 v_vTexcoord;
+varying vec4 v_vColour;
+
+void main()
+{
+    gl_FragColor = v_vColour * texture2D( gm_BaseTexture, v_vTexcoord );
+}
+
+#version 120
+#define LOWPREC 
+#define lowp
+#define mediump
+#define highp
+#define precision
+#define	MATRIX_VIEW 					0
+#define	MATRIX_PROJECTION 				1
+#define	MATRIX_WORLD 					2
+#define	MATRIX_WORLD_VIEW 				3
+#define	MATRIX_WORLD_VIEW_PROJECTION 	4
+#define	MATRICES_MAX					5
+
+uniform mat4 gm_Matrices[MATRICES_MAX]; 
+
+uniform bool gm_LightingEnabled;
+uniform bool gm_VS_FogEnabled;
+uniform float gm_FogStart;
+uniform float gm_RcpFogRange;
+
+#define MAX_VS_LIGHTS	8
+#define MIRROR_WIN32_LIGHTING_EQUATION
+
+
+//#define	MAX_VS_LIGHTS					8
+uniform vec4   gm_AmbientColour;							// rgb=colour, a=1
+uniform vec4   gm_Lights_Direction[MAX_VS_LIGHTS];		// normalised direction
+uniform vec4   gm_Lights_PosRange[MAX_VS_LIGHTS];			// X,Y,Z position,  W range
+uniform vec4   gm_Lights_Colour[MAX_VS_LIGHTS];			// rgb=colour, a=1
+
+float CalcFogFactor(vec4 pos)
+{
+	if (gm_VS_FogEnabled)
+	{
+		vec4 viewpos = gm_Matrices[MATRIX_WORLD_VIEW] * pos;
+		float fogfactor = ((viewpos.z - gm_FogStart) * gm_RcpFogRange);
+		return fogfactor;
+	}
+	else
+	{
+		return 0.0;
+	}
+}
+
+vec4 DoDirLight(vec3 ws_normal, vec4 dir, vec4 diffusecol)
+{
+	float dotresult = dot(ws_normal, dir.xyz);
+	dotresult = max(0.0, dotresult);
+
+	return dotresult * diffusecol;
+}
+
+vec4 DoPointLight(vec3 ws_pos, vec3 ws_normal, vec4 posrange, vec4 diffusecol)
+{
+	vec3 diffvec = ws_pos - posrange.xyz;
+	float veclen = length(diffvec);
+	diffvec /= veclen;	// normalise
+#ifdef MIRROR_WIN32_LIGHTING_EQUATION
+	// This is based on the Win32 D3D and OpenGL falloff model, where:
+	// Attenuation = 1.0f / (factor0 + (d * factor1) + (d*d * factor2))
+	// For some reason, factor0 is set to 0.0f while factor1 is set to 1.0f/lightrange (on both D3D and OpenGL)
+	// This'll result in no visible falloff as 1.0f / (d / lightrange) will always be larger than 1.0f (if the vertex is within range)
+	float atten = 1.0 / (veclen / posrange.w);
+	if (veclen > posrange.w)
+	{
+		atten = 0.0;
+	}
+#else
+	float atten = clamp( (1.0 - (veclen / posrange.w)), 0.0, 1.0);		// storing 1.0f/range instead would save a rcp
+#endif
+	float dotresult = dot(ws_normal, diffvec);
+	dotresult = max(0.0, dotresult);
+
+	return dotresult * atten * diffusecol;
+}
+
+vec4 DoLighting(vec4 vertexcolour, vec4 objectspacepos, vec3 objectspacenormal)
+{
+	if (gm_LightingEnabled)
+	{
+		// Normally we'd have the light positions\\directions back-transformed from world to object space
+		// But to keep things simple for the moment we'll just transform the normal to world space
+		vec4 objectspacenormal4 = vec4(objectspacenormal, 0.0);
+		vec3 ws_normal;
+		ws_normal = (gm_Matrices[MATRIX_WORLD_VIEW] * objectspacenormal4).xyz;
+		ws_normal = -normalize(ws_normal);
+
+		vec3 ws_pos;
+		ws_pos = (gm_Matrices[MATRIX_WORLD] * objectspacepos).xyz;
+
+		// Accumulate lighting from different light types
+		vec4 accumcol = vec4(0.0, 0.0, 0.0, 0.0);		
+		for(int i = 0; i < MAX_VS_LIGHTS; i++)
+		{
+			accumcol += DoDirLight(ws_normal, gm_Lights_Direction[i], gm_Lights_Colour[i]);
+		}
+
+		for(int i = 0; i < MAX_VS_LIGHTS; i++)
+		{
+			accumcol += DoPointLight(ws_pos, ws_normal, gm_Lights_PosRange[i], gm_Lights_Colour[i]);
+		}
+
+		accumcol *= vertexcolour;
+		accumcol += gm_AmbientColour;
+		accumcol = min(vec4(1.0, 1.0, 1.0, 1.0), accumcol);
+		accumcol.a = vertexcolour.a;
+		return accumcol;
+	}
+	else
+	{
+		return vertexcolour;
+	}
+}
+
+#define _YY_GLSL_ 1
+//
+// Simple passthrough vertex shader
+//
+attribute vec3 in_Position;                  // (x,y,z)
+//attribute vec3 in_Normal;                  // (x,y,z)     unused in this shader.
+attribute vec4 in_Colour;                    // (r,g,b,a)
+attribute vec2 in_TextureCoord;              // (u,v)
+
+varying vec2 v_vTexcoord;
+varying vec4 v_vColour;
+
+void main()
+{
+    vec4 object_space_pos = vec4( in_Position.x, in_Position.y, in_Position.z, 1.0);
+    gl_Position = gm_Matrices[MATRIX_WORLD_VIEW_PROJECTION] * object_space_pos;
+    
+    v_vColour = in_Colour;
+    v_vTexcoord = in_TextureCoord;
+}
+
+#version 120
+#define LOWPREC 
+#define lowp
+#define mediump
+#define highp
+#define precision
+// Uniforms look like they're shared between vertex and fragment shaders in GLSL, so we have to be careful to avoid name clashes
+
+uniform sampler2D gm_BaseTexture;
+
+uniform bool gm_PS_FogEnabled;
+uniform vec4 gm_FogColour;
+uniform bool gm_AlphaTestEnabled;
+uniform float gm_AlphaRefValue;
+
+void DoAlphaTest(vec4 SrcColour)
+{
+	if (gm_AlphaTestEnabled)
+	{
+		if (SrcColour.a <= gm_AlphaRefValue)
+		{
+			discard;
+		}
+	}
+}
+
+void DoFog(inout vec4 SrcColour, float fogval)
+{
+	if (gm_PS_FogEnabled)
+	{
+		SrcColour = mix(SrcColour, gm_FogColour, clamp(fogval, 0.0, 1.0)); 
+	}
+}
+
+#define _YY_GLSL_ 1
+//
+// Simple passthrough fragment shader
+//
+varying vec2 v_vTexcoord;
+varying vec4 v_vColour;
+
+void main()
+{
+    gl_FragColor = v_vColour * texture2D( gm_BaseTexture, v_vTexcoord );
+}
+
+#define	MATRIX_VIEW 					0
+#define	MATRIX_PROJECTION 				1
+#define	MATRIX_WORLD 					2
+#define	MATRIX_WORLD_VIEW 				3
+#define	MATRIX_WORLD_VIEW_PROJECTION 	4
+#define	MATRICES_MAX					5
+
+float4x4 	gm_Matrices[MATRICES_MAX] : register(c0);
+
+bool 	gm_LightingEnabled;
+bool 	gm_VS_FogEnabled;
+float 	gm_FogStart;
+float 	gm_RcpFogRange;
+
+#define	MAX_VS_LIGHTS					8
+float4 gm_AmbientColour;							// rgb=colour, a=1
+float3 gm_Lights_Direction[MAX_VS_LIGHTS];			// normalised direction
+float4 gm_Lights_PosRange[MAX_VS_LIGHTS];			// X,Y,Z position,  W range
+float4 gm_Lights_Colour[MAX_VS_LIGHTS];				// rgb=colour, a=1
+
+
+// GameMaker reserved and common types/inputs
+
+sampler2D gm_BaseTexture : register(S0);
+
+bool 	gm_PS_FogEnabled;
+float4 	gm_FogColour;
+bool 	gm_AlphaTestEnabled;
+float4	gm_AlphaRefValue;
+
+in_Position
+in_Colour
+in_TextureCoord
+fnt_Academy1
+Romance Academy 7 Mayusc
+font1
+Arial Black
+fnt_num_op
+Romance Academy 7 (Lat,Pt)
+fnt_num_op_rus
+Diary of an 8-bit mage
+fnt_hud_1
+fnt_hud_2
+5x5 pxl
+fnt_Textbox
+fnt_Textbox_ru
+obj_controlador
+obj_load_bar
+obj_load_circle
+obj_transition
+test_ddlc
+obj_load
+sprites_load
+obj_2000
+obj_flags
+obj_hearth_menu
+obj_spark
+obj_get_name
+obj_flower
+obj_buttons
+obj_text_h
+obj_game_bg
+obj_giffany_game
+obj_text_box
+obj_day_night
+obj_SPACE
+obj_giffany_mouth
+obj_giffany_eyes
+obj_opcion
+obj_gf_chibi
+obj_cat
+obj_coin
+obj_heart_small
+obj_text_box_img
+obj_life_min
+obj_laught_controller
+obj_gif_laugh
+obj_mouse
+obj_hud_text
+obj_giffany_2
+obj_giffany_anim_frame
+obj_camera
+obj_open_window
+obj_programers
+obj_no_soy
+obj_special
+obj_example
+obj_control
+obj_exit
+obj_backgorund_hud
+room_inicio
+Instances
+rm_intro
+Assets_1
+graphic_61D55A8C
+graphic_4EA7A164
+graphic_70A1DCB1
+rm_idiom
+Instances_1
+rm_menu
+Mouse
+graphic_54BFAB5B
+rm_history
+graphic_195B956C
+rm_game
+Hud
+opciones
+Giffany
+BG
+rm_test
+Compatibility_Instances_Depth_0
+Compatibility_Colour
+room_test_giffany
+rm_tests
+Default
+gml_Script_TXT_divertido
+gml_Script_AF_divertido
+gml_Script_IDLE_divertido
+gml_Script_TXT_inicio
+gml_Script_AF_inicio
+gml_Script_A_Correct_bt_inicio
+gml_Script_TXT_inicio_2
+gml_Script_AF_inicio_2
+gml_Script_A_Correct_bt_inicio_2
+gml_Script_TXT_cosas_lindas
+gml_Script_AF_cosas_lindas
+gml_Script_A_Correct_bt_cosas_lindas
+gml_Script_TXT_clase
+gml_Script_AF_clase
+gml_Script_Op_1_clase
+gml_Script_Op_2_clase
+gml_Script_TXT_Op_1_clase
+gml_Script_AF_Op_1_clase
+gml_Script_IDLE_Op_1_clase
+gml_Script_TXT_Op_2_clase
+gml_Script_AF_Op_2_clase
+gml_Script_IDLE_Op_2_clase
+gml_Script_IDLE_clase
+gml_Script_scr_opciones
+gml_Script_scr_opciones_no_wrong
+gml_Script_TXT_intenta
+gml_Script_AF_intenta
+gml_Script_scr_incorrecto
+gml_Script_scr_points
+gml_Script_scr_set_newquest
+gml_Script_scr_save
+gml_Script_scr_load
+gml_Script_scr_cat_creation
+gml_Script_TXT_demo
+gml_Script_AF_demo
+gml_Script_Op_1_demo
+gml_Script_Op_2_demo
+gml_Script_ExecuteShell1
+gml_Object_obj_controlador_Create_0
+gml_Object_obj_controlador_Alarm_0
+gml_Object_obj_controlador_Alarm_1
+gml_Object_obj_controlador_Step_0
+gml_Object_obj_controlador_Other_4
+gml_Object_obj_controlador_Draw_0
+gml_Object_obj_controlador_PreCreate_0
+gml_Object_obj_load_bar_Create_0
+gml_Object_obj_load_bar_Step_0
+gml_Object_obj_load_bar_Draw_0
+gml_Object_obj_load_bar_CleanUp_0
+gml_Object_obj_load_bar_PreCreate_0
+gml_Object_obj_load_circle_Step_0
+gml_Object_obj_load_circle_PreCreate_0
+gml_Object_obj_transition_Create_0
+gml_Object_obj_transition_Alarm_0
+gml_Object_obj_transition_Step_0
+gml_Object_obj_transition_Draw_64
+gml_Object_obj_transition_PreCreate_0
+gml_Object_test_ddlc_Create_0
+gml_Object_test_ddlc_Alarm_0
+gml_Object_test_ddlc_Step_0
+gml_Object_test_ddlc_Draw_0
+gml_Object_test_ddlc_CleanUp_0
+gml_Object_test_ddlc_PreCreate_0
+gml_Object_obj_load_Create_0
+gml_Object_obj_load_Alarm_0
+gml_Object_obj_load_Alarm_1
+gml_Object_obj_load_Step_0
+gml_Object_obj_load_Step_1
+gml_Object_obj_load_Step_2
+gml_Object_obj_load_Other_10
+gml_Object_obj_load_PreCreate_0
+gml_Object_sprites_load_Create_0
+gml_Object_sprites_load_Step_0
+gml_Object_sprites_load_Other_7
+gml_Object_sprites_load_PreCreate_0
+gml_Object_obj_2000_Create_0
+gml_Object_obj_2000_Alarm_0
+gml_Object_obj_2000_Step_0
+gml_Object_obj_2000_Other_7
+gml_Object_obj_2000_PreCreate_0
+gml_Object_obj_flags_Alarm_0
+gml_Object_obj_flags_Step_0
+gml_Object_obj_flags_Mouse_4
+gml_Object_obj_flags_Mouse_10
+gml_Object_obj_flags_Draw_0
+gml_Object_obj_flags_PreCreate_0
+gml_Object_obj_hearth_menu_Create_0
+gml_Object_obj_hearth_menu_Alarm_0
+gml_Object_obj_hearth_menu_Alarm_1
+gml_Object_obj_hearth_menu_Step_0
+gml_Object_obj_hearth_menu_PreCreate_0
+gml_Object_obj_spark_Create_0
+gml_Object_obj_spark_Step_0
+gml_Object_obj_spark_PreCreate_0
+gml_Object_obj_get_name_Create_0
+gml_Object_obj_get_name_Destroy_0
+gml_Object_obj_get_name_Alarm_0
+gml_Object_obj_get_name_Alarm_1
+gml_Object_obj_get_name_Alarm_2
+gml_Object_obj_get_name_Step_0
+gml_Object_obj_get_name_Mouse_4
+gml_Object_obj_get_name_Draw_0
+gml_Object_obj_get_name_KeyPress_13
+gml_Object_obj_get_name_KeyRelease_13
+gml_Object_obj_get_name_PreCreate_0
+gml_Object_obj_flower_Create_0
+gml_Object_obj_flower_Step_0
+gml_Object_obj_flower_Mouse_7
+gml_Object_obj_flower_Mouse_4
+gml_Object_obj_flower_PreCreate_0
+gml_Object_obj_buttons_Create_0
+gml_Object_obj_buttons_Alarm_0
+gml_Object_obj_buttons_Step_0
+gml_Object_obj_buttons_Mouse_10
+gml_Object_obj_buttons_Mouse_11
+gml_Object_obj_buttons_Mouse_4
+gml_Object_obj_buttons_PreCreate_0
+gml_Object_obj_text_h_Create_0
+gml_Object_obj_text_h_Step_0
+gml_Object_obj_text_h_Draw_0
+gml_Object_obj_text_h_PreCreate_0
+gml_Object_obj_game_bg_Create_0
+gml_Object_obj_game_bg_Draw_0
+gml_Object_obj_game_bg_PreCreate_0
+gml_Object_obj_giffany_game_Create_0
+gml_Object_obj_giffany_game_Alarm_0
+gml_Object_obj_giffany_game_Step_0
+gml_Object_obj_giffany_game_Draw_0
+gml_Object_obj_giffany_game_PreCreate_0
+gml_Object_obj_text_box_Create_0
+gml_Object_obj_text_box_Alarm_0
+gml_Object_obj_text_box_Alarm_1
+gml_Object_obj_text_box_Step_0
+gml_Object_obj_text_box_Other_10
+gml_Object_obj_text_box_Other_11
+gml_Object_obj_text_box_Draw_64
+gml_Object_obj_text_box_PreCreate_0
+gml_Object_obj_day_night_Create_0
+gml_Object_obj_day_night_Draw_64
+gml_Object_obj_day_night_PreCreate_0
+gml_Object_obj_SPACE_Create_0
+gml_Object_obj_SPACE_Step_0
+gml_Object_obj_SPACE_Mouse_4
+gml_Object_obj_SPACE_Draw_64
+gml_Object_obj_SPACE_PreCreate_0
+gml_Object_obj_giffany_mouth_Create_0
+gml_Object_obj_giffany_mouth_Alarm_0
+gml_Object_obj_giffany_mouth_Step_0
+gml_Object_obj_giffany_mouth_Draw_0
+gml_Object_obj_giffany_mouth_PreCreate_0
+gml_Object_obj_giffany_eyes_Create_0
+gml_Object_obj_giffany_eyes_Alarm_0
+gml_Object_obj_giffany_eyes_Step_0
+gml_Object_obj_giffany_eyes_Draw_0
+gml_Object_obj_giffany_eyes_PreCreate_0
+gml_Object_obj_opcion_Create_0
+gml_Object_obj_opcion_Alarm_0
+gml_Object_obj_opcion_Step_0
+gml_Object_obj_opcion_Step_1
+gml_Object_obj_opcion_Step_2
+gml_Object_obj_opcion_Mouse_10
+gml_Object_obj_opcion_Mouse_11
+gml_Object_obj_opcion_Mouse_4
+gml_Object_obj_opcion_Other_10
+gml_Object_obj_opcion_Draw_0
+gml_Object_obj_opcion_KeyPress_13
+gml_Object_obj_opcion_KeyPress_82
+gml_Object_obj_opcion_PreCreate_0
+gml_Object_obj_gf_chibi_Create_0
+gml_Object_obj_gf_chibi_Alarm_0
+gml_Object_obj_gf_chibi_Step_0
+gml_Object_obj_gf_chibi_Draw_73
+gml_Object_obj_gf_chibi_Draw_64
+gml_Object_obj_gf_chibi_PreCreate_0
+gml_Object_obj_cat_Create_0
+gml_Object_obj_cat_Draw_64
+gml_Object_obj_cat_PreCreate_0
+gml_Object_obj_coin_Step_0
+gml_Object_obj_coin_Draw_64
+gml_Object_obj_coin_PreCreate_0
+gml_Object_obj_heart_small_Create_0
+gml_Object_obj_heart_small_Alarm_0
+gml_Object_obj_heart_small_Step_0
+gml_Object_obj_heart_small_Draw_64
+gml_Object_obj_heart_small_PreCreate_0
+gml_Object_obj_text_box_img_Create_0
+gml_Object_obj_text_box_img_Step_0
+gml_Object_obj_text_box_img_Step_1
+gml_Object_obj_text_box_img_Step_2
+gml_Object_obj_text_box_img_PreCreate_0
+gml_Object_obj_life_min_Create_0
+gml_Object_obj_life_min_Alarm_0
+gml_Object_obj_life_min_Alarm_1
+gml_Object_obj_life_min_Step_0
+gml_Object_obj_life_min_Draw_64
+gml_Object_obj_life_min_PreCreate_0
+gml_Object_obj_laught_controller_Create_0
+gml_Object_obj_laught_controller_Mouse_4
+gml_Object_obj_laught_controller_Other_10
+gml_Object_obj_laught_controller_PreCreate_0
+gml_Object_obj_gif_laugh_Create_0
+gml_Object_obj_gif_laugh_Step_0
+gml_Object_obj_gif_laugh_PreCreate_0
+gml_Object_obj_mouse_Create_0
+gml_Object_obj_mouse_Step_0
+gml_Object_obj_mouse_Step_1
+gml_Object_obj_mouse_Step_2
+gml_Object_obj_mouse_Mouse_53
+gml_Object_obj_mouse_Mouse_56
+gml_Object_obj_mouse_Draw_64
+gml_Object_obj_mouse_CleanUp_0
+gml_Object_obj_mouse_PreCreate_0
+gml_Object_obj_hud_text_Create_0
+gml_Object_obj_hud_text_Alarm_0
+gml_Object_obj_hud_text_Alarm_1
+gml_Object_obj_hud_text_Step_1
+gml_Object_obj_hud_text_Step_0
+gml_Object_obj_hud_text_Other_10
+gml_Object_obj_hud_text_Other_11
+gml_Object_obj_hud_text_Draw_64
+gml_Object_obj_hud_text_KeyPress_107
+gml_Object_obj_hud_text_KeyPress_109
+gml_Object_obj_hud_text_PreCreate_0
+gml_Object_obj_giffany_2_Create_0
+gml_Object_obj_giffany_2_Alarm_0
+gml_Object_obj_giffany_2_Step_0
+gml_Object_obj_giffany_2_PreCreate_0
+gml_Object_obj_giffany_anim_frame_Create_0
+gml_Object_obj_giffany_anim_frame_Alarm_0
+gml_Object_obj_giffany_anim_frame_Step_0
+gml_Object_obj_giffany_anim_frame_PreCreate_0
+gml_Object_obj_camera_Create_0
+gml_Object_obj_camera_Step_1
+gml_Object_obj_camera_Step_0
+gml_Object_obj_camera_Keyboard_13
+gml_Object_obj_camera_Keyboard_107
+gml_Object_obj_camera_Keyboard_109
+gml_Object_obj_camera_PreCreate_0
+gml_Object_obj_open_window_Create_0
+gml_Object_obj_open_window_Alarm_0
+gml_Object_obj_open_window_Alarm_1
+gml_Object_obj_open_window_Step_0
+gml_Object_obj_open_window_Draw_0
+gml_Object_obj_open_window_PreCreate_0
+gml_Object_obj_programers_Create_0
+gml_Object_obj_programers_Alarm_0
+gml_Object_obj_programers_Alarm_1
+gml_Object_obj_programers_Step_0
+gml_Object_obj_programers_Other_7
+gml_Object_obj_programers_KeyPress_32
+gml_Object_obj_programers_PreCreate_0
+gml_Object_obj_no_soy_Create_0
+gml_Object_obj_no_soy_Alarm_0
+gml_Object_obj_no_soy_Step_0
+gml_Object_obj_no_soy_CleanUp_0
+gml_Object_obj_no_soy_PreCreate_0
+gml_Object_obj_special_Create_0
+gml_Object_obj_special_Alarm_0
+gml_Object_obj_special_Step_0
+gml_Object_obj_special_Other_5
+gml_Object_obj_special_Other_10
+gml_Object_obj_special_PreCreate_0
+gml_Object_obj_example_Create_0
+gml_Object_obj_example_Alarm_0
+gml_Object_obj_example_PreCreate_0
+gml_Object_obj_control_Create_0
+gml_Object_obj_control_Alarm_0
+gml_Object_obj_control_Step_2
+gml_Object_obj_control_Step_0
+gml_Object_obj_control_Draw_0
+gml_Object_obj_control_PreCreate_0
+gml_Object_obj_exit_Create_0
+gml_Object_obj_exit_Mouse_10
+gml_Object_obj_exit_Mouse_11
+gml_Object_obj_exit_Mouse_0
+gml_Object_obj_exit_Draw_64
+gml_Object_obj_exit_PreCreate_0
+gml_Object_obj_backgorund_hud_Create_0
+gml_Object_obj_backgorund_hud_Step_0
+gml_Object_obj_backgorund_hud_Draw_0
+gml_Object_obj_backgorund_hud_Draw_73
+gml_Object_obj_backgorund_hud_PreCreate_0
+gml_Room_rm_idiom_Create
+gml_RoomCC_rm_idiom_0_Create
+gml_RoomCC_rm_idiom_1_Create
+gml_RoomCC_rm_idiom_2_Create
+gml_RoomCC_rm_idiom_3_Create
+gml_Room_rm_menu_Create
+gml_RoomCC_rm_menu_0_Create
+gml_RoomCC_rm_menu_1_Create
+gml_RoomCC_rm_menu_2_Create
+gml_Room_rm_history_Create
+gml_Room_rm_game_Create
+gml_RoomCC_rm_game_0_Create
+gml_RoomCC_rm_game_1_Create

@@ -1,0 +1,4 @@
+monika = 0;
+GMS = 0;
+Unity = 0;
+alarm_set(0, 60);

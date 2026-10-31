@@ -1,0 +1,17 @@
+.localvar 0 arguments
+
+:[0]
+pushi.e 0
+conv.i.v
+pushi.e 10
+conv.i.v
+pushi.e 100
+conv.i.v
+call.i scr_points(argc=3)
+popz.v
+push.s "inicio_2"@71
+conv.s.v
+call.i scr_set_newquest(argc=1)
+popz.v
+
+:[end]

@@ -1,0 +1,11 @@
+global.idioma = "";
+image_xscale = 3;
+image_yscale = 3;
+Text = "";
+digit = "|";
+confirmado = 0;
+save = 0;
+set = 1;
+active = 1;
+draw = "";
+alarm_set(0, 30);

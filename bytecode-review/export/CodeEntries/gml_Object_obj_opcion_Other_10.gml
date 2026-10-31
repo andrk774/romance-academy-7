@@ -1,0 +1,10 @@
+image_index = 0;
+image_speed = 0;
+mus_play = 1;
+activo = 0;
+numero = "0";
+opcion = "Defecto";
+correcto = 0;
+num_op = "";
+interactive = 1;
+scr = "";

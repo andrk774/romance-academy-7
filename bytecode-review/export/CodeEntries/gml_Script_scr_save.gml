@@ -1,0 +1,14 @@
+ini_open("Data.ini");
+ini_write_real("Data", "Combo", global.combo);
+ini_write_real("Data", "Love_points", global.love_points);
+ini_write_real("Data", "Health", global.salud);
+ini_write_real("Data", "Lifes", global.vidas);
+ini_write_real("Data", "Charisma", global.carisma);
+ini_write_real("Data", "Damage", global.damage);
+ini_write_real("Data", "Power_ups", global.power_ups);
+ini_write_real("Data", "Day", global.day);
+ini_write_real("Data", "Hour", global.hour);
+ini_write_real("Data", "Minutes", global.minutes);
+ini_write_string("Chaper", "Quest", global.quest);
+ini_write_real("Chaper", "Chaper", global.chaper);
+ini_close();

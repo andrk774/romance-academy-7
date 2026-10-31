@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Romance Academy Local Build, O=Local Development, C=US
+Signer #1 certificate SHA-256 digest: e3acbc43310d74b083d034890f1f487e47ef2fe47d9b909621c3358f47c0bf20
+Signer #1 certificate SHA-1 digest: 4467e120bce501c1e3bf2e77ae1d95178f23abb9
+Signer #1 certificate MD5 digest: 3ea6f95bc70313f7c4f68dfd2fd862f7
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: bcafe4dab1da4d5200646a53b3773ee0c25a5a6aec13574dcee14f86248347f7
+Signer #1 public key SHA-1 digest: 7b769f01d05347c7d80cf3ff12fd49efa4d7dced
+Signer #1 public key MD5 digest: eb0ea6969e8e9bb8a186b04fa1338fe3

@@ -1,0 +1,11 @@
+{
+    "JarBytes":  107631236,
+    "JarSHA256":  "A254B416C1B5D89185FABE2BF234392F34AE8DDBBF25937D7ED03875CD69FF1D",
+    "ChangedOriginalFiles":  [
+
+                             ],
+    "BrokenDocumentationLinks":  [
+
+                                 ],
+    "TestResult":  "PASS: 1069 assertions; 45 sprites / 651 frames; 28 WAV files; 4 languages; both story branches; save round trip and legacy import; 9 rendered previews.\nRuntime: 1.8.0_511"
+}

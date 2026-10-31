@@ -1,0 +1,10 @@
+global.letra = "";
+x = 255;
+y = 496;
+image_xscale = 2.5;
+image_yscale = 2.5;
+image_speed = 0;
+image_index = 0;
+old_letra = "";
+al = 1;
+instance_deactivate_object(id);

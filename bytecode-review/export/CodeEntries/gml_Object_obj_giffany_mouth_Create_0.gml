@@ -1,0 +1,9 @@
+global.letra = "";
+image_xscale = obj_giffany_game.image_xscale;
+image_yscale = obj_giffany_game.image_yscale;
+x = obj_giffany_game.x + (26 * image_xscale);
+y = obj_giffany_game.y - (102 * image_yscale);
+image_speed = 0;
+image_index = 0;
+old_letra = "";
+al = 1;
