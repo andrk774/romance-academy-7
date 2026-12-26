@@ -186,6 +186,7 @@ public final class GamePanel extends JPanel implements KeyListener, MouseListene
         double scale = Math.min(getWidth() / (double)WIDTH, getHeight() / (double)HEIGHT);
         g.translate((getWidth() - WIDTH * scale) / 2, (getHeight() - HEIGHT * scale) / 2); g.scale(scale, scale);
         g.clipRect(0, 0, WIDTH, HEIGHT);
+        g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
         g.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_NEAREST_NEIGHBOR);
         g.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
         buttons.clear();
@@ -365,14 +366,19 @@ public final class GamePanel extends JPanel implements KeyListener, MouseListene
 
     private void card(Graphics2D g, int x, int y, int w, int h) {
         g.setColor(new Color(85, 24, 98, 150)); g.fillRoundRect(x + 5, y + 7, w, h, 22, 22);
-        g.setColor(new Color(255, 240, 253)); g.fillRoundRect(x, y, w, h, 22, 22);
+        g.setPaint(new GradientPaint(x, y, new Color(0xfffafa), x, y+h, new Color(0xf4e3ff)));
+        g.fillRoundRect(x, y, w, h, 22, 22);
+        g.setColor(new Color(255, 255, 255, 212));
+        g.drawRoundRect(x+3, y+3, w-6, h-6, 19, 19);
         g.setStroke(new BasicStroke(3)); g.setColor(PINK); g.drawRoundRect(x, y, w, h, 22, 22);
     }
 
     private void button(Graphics2D g, int x, int y, int w, int h, String label, Runnable action) {
         Rectangle rect = new Rectangle(x, y, w, h); boolean hover = rect.contains(mouseX, mouseY);
         g.setColor(INK); g.fillRoundRect(x + 3, y + 4, w, h, 12, 12);
-        g.setColor(hover ? new Color(255, 184, 237) : new Color(78, 206, 223)); g.fillRoundRect(x, y, w, h, 12, 12);
+        g.setPaint(new GradientPaint(x, y, hover ? new Color(0xffdef7) : new Color(0xbcfff9),
+                                     x, y+h, hover ? new Color(0xff95d9) : new Color(0x51c9df)));
+        g.fillRoundRect(x, y, w, h, 12, 12);
         g.setColor(Color.WHITE); g.setStroke(new BasicStroke(2)); g.drawRoundRect(x + 3, y + 3, w - 6, h - 6, 10, 10);
         centered(g, label, x + w / 2, y + h / 2 + 7, 20, INK);
         buttons.add(new Button(rect, action));

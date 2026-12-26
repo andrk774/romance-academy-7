@@ -309,13 +309,25 @@ public final class GameView extends View {
     private void fill(Canvas c, float x, float y, float width, float height, int color, float radius) {
         paint.setColor(color); paint.setStyle(Paint.Style.FILL); c.drawRoundRect(x, y, x + width, y + height, radius, radius, paint);
     }
+    // Reuse gradients across draws, including when several buttons share a size.
+    private final LinearGradient paper = new LinearGradient(0,0,0,1,0xfffffafa,0xfff4e3ff,Shader.TileMode.CLAMP);
+    private final LinearGradient aqua = new LinearGradient(0,0,0,1,0xffbcfff9,0xff51c9df,Shader.TileMode.CLAMP);
+    private final Matrix shades = new Matrix();
+    private void enamel(Canvas c, int x, int y, int w, int h, LinearGradient color, int radius) {
+        shades.setScale(1, h);
+        shades.postTranslate(x, y);
+        color.setLocalMatrix(shades);
+        paint.setShader(color);
+        fill(c, x, y, w, h, Color.WHITE, radius);
+        paint.setShader(null);
+    }
     private void card(Canvas c, int x, int y, int width, int height) {
         fill(c, x + 5, y + 7, width, height, 0x99551862, 22); fill(c, x, y, width, height, PINK, 22);
-        fill(c, x + 3, y + 3, width - 6, height - 6, 0xfffff0fd, 19);
+        enamel(c, x + 3, y + 3, width - 6, height - 6, paper, 19);
     }
     private void button(Canvas c, int x, int y, int width, int height, String text, Runnable action) {
         fill(c, x + 3, y + 4, width, height, INK, 12); fill(c, x, y, width, height, Color.WHITE, 12);
-        fill(c, x + 3, y + 3, width - 6, height - 6, 0xff4ecedf, 10);
+        enamel(c, x + 3, y + 3, width - 6, height - 6, aqua, 10);
         centered(c, text, x + width / 2, y + height / 2 + 7, 20, INK);
         buttons.add(new Button(new RectF(x, y, x + width, y + height), action));
     }
