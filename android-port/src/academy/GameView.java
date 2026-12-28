@@ -30,7 +30,8 @@ public final class GameView extends View {
     private Screen screen = Screen.INTRO;
     private boolean running, changingLanguage, specialShown;
     private double elapsed, time, shownPoints, shownHealth;
-    private float scale = 1, originX, originY, downX, downY;
+    private float scale = 1, originX, originY;
+    private final TapGesture tap = new TapGesture();
     private long lastFrame, savedRevision;
     private int portraitClicks;
     private String letter;
@@ -69,7 +70,7 @@ public final class GameView extends View {
         if (running) return;
         running = true; lastFrame = SystemClock.uptimeMillis(); audio.resume(); postOnAnimation(frame);
     }
-    public void pause() { running = false; removeCallbacks(frame); saves.save(state); audio.pause(); }
+    public void pause() { running = false; tap.cancel(); removeCallbacks(frame); saves.save(state); audio.pause(); }
     public void close() { pause(); audio.close(); assets.trim(); }
     public void trim() { assets.trim(); }
     public void back() {
@@ -339,9 +340,11 @@ public final class GameView extends View {
         c.drawText(line.toString(), center ? x + width / 2 : x, y, paint);
     }
     @Override public boolean onTouchEvent(android.view.MotionEvent event) {
-        if (event.getActionMasked() == MotionEvent.ACTION_DOWN) { downX = event.getX(); downY = event.getY(); return true; }
+        if (!running) { tap.cancel(); return true; }
+        if (event.getActionMasked() == MotionEvent.ACTION_CANCEL || event.getActionMasked() == MotionEvent.ACTION_POINTER_DOWN) { tap.cancel(); return true; }
+        if (event.getActionMasked() == MotionEvent.ACTION_DOWN) { tap.begin(event.getPointerId(0), event.getX(), event.getY()); return true; }
         if (event.getActionMasked() == MotionEvent.ACTION_UP) {
-            if (Math.hypot(event.getX() - downX, event.getY() - downY) > 32 * getResources().getDisplayMetrics().density) return true;
+            if (!tap.finish(event.getPointerId(0), event.getX(), event.getY(), 32 * getResources().getDisplayMetrics().density)) return true;
             performClick(); float x = (event.getX() - originX) / scale, y = (event.getY() - originY) / scale;
             List<Button> targets = new ArrayList<Button>(buttons); Collections.reverse(targets);
             for (Button b : targets) if (b.bounds.contains(x, y)) { audio.effect("snd_select"); b.action.run(); invalidate(); return true; }
